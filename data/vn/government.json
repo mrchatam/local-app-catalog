@@ -1,0 +1,16 @@
+{
+  "country": "VN",
+  "category": "government",
+  "apps": [
+    {
+      "package": "jp.ne.ibis.ibispaintx.app",
+      "label": "ibis Paint X",
+      "category": "government",
+      "country": "VN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-29",
+      "evidence": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaintx.app&gl=VN&hl=en"
+    }
+  ]
+}
