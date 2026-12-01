@@ -15,6 +15,30 @@
       "verified_at": "2026-10-08"
     },
     {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "government",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-01",
+      "evidence": "https://myket.ir/app/com.gojek.gopay",
+      "store": "myket",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "package": "com.jobvision.app",
+      "label": "جاب ویژن: استخدام | کاریابی",
+      "category": "government",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-01",
+      "evidence": "https://myket.ir/app/com.jobvision.app",
+      "store": "myket",
+      "verified_at": "2026-12-01"
+    },
+    {
       "package": "com.oxiwyle.modernage2",
       "label": "MA 2 – President Simulator",
       "category": "government",
@@ -49,6 +73,18 @@
       "evidence": "https://myket.ir/app/com.windyty.android",
       "store": "myket",
       "verified_at": "2026-10-08"
+    },
+    {
+      "package": "ir.ayantech.pishkhan24",
+      "label": "Pishkhan 24",
+      "category": "government",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-01",
+      "evidence": "https://myket.ir/app/ir.ayantech.pishkhan24",
+      "store": "myket",
+      "verified_at": "2026-12-01"
     },
     {
       "package": "org.wikipedia",
