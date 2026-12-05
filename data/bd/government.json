@@ -3,6 +3,36 @@
   "category": "government",
   "apps": [
     {
+      "package": "com.GhostInteractive.BusSimulatorBangladesh",
+      "label": "Bus Simulator Bangladesh",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-05",
+      "evidence": "https://play.google.com/store/apps/details?id=com.GhostInteractive.BusSimulatorBangladesh&gl=BD&hl=en"
+    },
+    {
+      "package": "com.bdtraintracker.app",
+      "label": "Train Tracker BD: Live Status",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-05",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bdtraintracker.app&gl=BD&hl=en"
+    },
+    {
+      "package": "com.trainjatra.app",
+      "label": "TrainJatra: BD Train Tracking",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-05",
+      "evidence": "https://play.google.com/store/apps/details?id=com.trainjatra.app&gl=BD&hl=en"
+    },
+    {
       "package": "net.wsapps.alllawsofbangladesh",
       "label": "All Laws Of Bangladesh",
       "category": "government",
