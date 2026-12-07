@@ -13,6 +13,26 @@
       "evidence": "https://play.google.com/store/apps/details?id=br.com.buscape.MainPack&gl=BR&hl=en"
     },
     {
+      "package": "br.com.lebiscuit",
+      "label": "Le biscuit: Compras online",
+      "category": "shopping",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=br.com.lebiscuit&gl=BR&hl=en"
+    },
+    {
+      "package": "br.com.madeiramadeira",
+      "label": "MadeiraMadeira: Compras Online",
+      "category": "shopping",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=br.com.madeiramadeira&gl=BR&hl=en"
+    },
+    {
       "package": "com.alibaba.intl.android.apps.poseidon",
       "label": "Alibaba.com - B2B marketplace",
       "category": "shopping",
@@ -73,6 +93,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.inditex.zara&gl=BR&hl=en"
     },
     {
+      "package": "com.meesho.supply",
+      "label": "Meesho: Online Shopping App",
+      "category": "shopping",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.meesho.supply&gl=BR&hl=en"
+    },
+    {
       "package": "com.mercadolibre",
       "label": "Mercado Livre: Compras e 10.10",
       "category": "shopping",
@@ -103,6 +133,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.ubuy&gl=BR&hl=en"
     },
     {
+      "package": "com.voghion.app",
+      "label": "Voghion - Online shopping app",
+      "category": "shopping",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.voghion.app&gl=BR&hl=en"
+    },
+    {
       "package": "com.worten.app",
       "label": "Worten",
       "category": "shopping",
@@ -131,6 +171,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=BR&hl=en"
+    },
+    {
+      "package": "de.aboutyou.mobile.app",
+      "label": "ABOUT YOU Online Fashion Shop",
+      "category": "shopping",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=de.aboutyou.mobile.app&gl=BR&hl=en"
     }
   ]
 }
