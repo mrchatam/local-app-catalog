@@ -1,0 +1,16 @@
+{
+  "country": "KR",
+  "category": "government",
+  "apps": [
+    {
+      "package": "com.NHNEnt.NDuelgo",
+      "label": "한게임 신맞고 : 대한민국 원조 고스톱",
+      "category": "government",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.NHNEnt.NDuelgo&gl=KR&hl=en"
+    }
+  ]
+}
