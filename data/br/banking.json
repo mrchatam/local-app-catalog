@@ -23,6 +23,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=br.com.bancobmg.bancodigital&gl=BR&hl=en"
     },
     {
+      "package": "br.com.bancobmg.bancodigital.atletico",
+      "label": "Bmg Galo: Conta, Crédito e Pix",
+      "category": "banking",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=br.com.bancobmg.bancodigital.atletico&gl=BR&hl=en"
+    },
+    {
       "package": "br.com.digio.uber",
       "label": "Uber Conta",
       "category": "banking",
@@ -93,6 +103,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.conceptispuzzles.picapix&gl=BR&hl=en"
     },
     {
+      "package": "com.liquidtecnologia.caiuopix",
+      "label": "Caiu o Pix?",
+      "category": "banking",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.liquidtecnologia.caiuopix&gl=BR&hl=en"
+    },
+    {
       "package": "com.pashapuma.pixminimal.iconpack",
       "label": "Pix-Minimal Black/White Icons",
       "category": "banking",
@@ -113,6 +133,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=es.lacaixa.mobile.android.newwapicon&gl=BR&hl=en"
     },
     {
+      "package": "goova.sofisa.client.v2",
+      "label": "Sofisa Direto: Conta e Cartão",
+      "category": "banking",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=goova.sofisa.client.v2&gl=BR&hl=en"
+    },
+    {
       "package": "id.co.bankbkemobile.digitalbank",
       "label": "SeaBank",
       "category": "banking",
@@ -131,6 +161,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-09-30",
       "evidence": "https://play.google.com/store/apps/details?id=io.cloudwalk.infinitepaydash&gl=BR&hl=en"
+    },
+    {
+      "package": "net.veritran.becl.prod",
+      "label": "BancoEstado",
+      "category": "banking",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=net.veritran.becl.prod&gl=BR&hl=en"
+    },
+    {
+      "package": "team.opay.pay",
+      "label": "OPay",
+      "category": "banking",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=team.opay.pay&gl=BR&hl=en"
     }
   ]
 }
