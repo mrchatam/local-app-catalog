@@ -21,6 +21,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.strzelba.cities_of_philippines&gl=PH&hl=en"
+    },
+    {
+      "package": "ph.billeasev2.mobile",
+      "label": "Billease - Buy Now, Pay Later",
+      "category": "government",
+      "country": "PH",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=ph.billeasev2.mobile&gl=PH&hl=en"
     }
   ]
 }

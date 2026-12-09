@@ -1,0 +1,26 @@
+{
+  "country": "NG",
+  "category": "streaming",
+  "apps": [
+    {
+      "package": "com.ludonairapro",
+      "label": "Ludo Naira",
+      "category": "streaming",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ludonairapro&gl=NG&hl=en"
+    },
+    {
+      "package": "net.comeandsee.thechosen",
+      "label": "The Chosen",
+      "category": "streaming",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=net.comeandsee.thechosen&gl=NG&hl=en"
+    }
+  ]
+}

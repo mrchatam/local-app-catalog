@@ -3,6 +3,16 @@
   "category": "government",
   "apps": [
     {
+      "package": "com.bestonlinenews.newsmexico",
+      "label": "México Noticias: Última Hora",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bestonlinenews.newsmexico&gl=MX&hl=en"
+    },
+    {
       "package": "mx.com.cosmocolor.movapp",
       "label": "Licencia Digital EDOMEX",
       "category": "government",
