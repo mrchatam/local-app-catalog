@@ -53,6 +53,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.google.android.videos&gl=BR&hl=en"
     },
     {
+      "package": "com.gov4cinefilmeseseries",
+      "label": "GoCine - Filmes e Séries",
+      "category": "streaming",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-10",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gov4cinefilmeseseries&gl=BR&hl=en"
+    },
+    {
       "package": "com.imdb.mobile",
       "label": "IMDb: Movies & TV Shows",
       "category": "streaming",
@@ -111,6 +121,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.vidangel.thechosen&gl=BR&hl=en"
+    },
+    {
+      "package": "net.comeandsee.thechosen",
+      "label": "The Chosen",
+      "category": "streaming",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-10",
+      "evidence": "https://play.google.com/store/apps/details?id=net.comeandsee.thechosen&gl=BR&hl=en"
+    },
+    {
+      "package": "oldflix.app",
+      "label": "Oldflix",
+      "category": "streaming",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-10",
+      "evidence": "https://play.google.com/store/apps/details?id=oldflix.app&gl=BR&hl=en"
     },
     {
       "package": "tv.pluto.android",
