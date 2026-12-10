@@ -1,0 +1,16 @@
+{
+  "country": "JP",
+  "category": "streaming",
+  "apps": [
+    {
+      "package": "jp.videomarket.android.cc",
+      "label": "ビデオマーケット-映画/アニメ/ドラマ-動画配信アプリ",
+      "category": "streaming",
+      "country": "JP",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-10",
+      "evidence": "https://play.google.com/store/apps/details?id=jp.videomarket.android.cc&gl=JP&hl=en"
+    }
+  ]
+}

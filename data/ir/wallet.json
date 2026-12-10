@@ -3,6 +3,18 @@
   "category": "wallet",
   "apps": [
     {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-10",
+      "evidence": "https://myket.ir/app/com.gojek.gopay",
+      "store": "myket",
+      "verified_at": "2026-12-10"
+    },
+    {
       "package": "com.ncwallet",
       "label": "NC Wallet: Crypto Without Fees",
       "category": "wallet",
