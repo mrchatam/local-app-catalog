@@ -13,6 +13,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.acemoneytransfer.android&gl=MX&hl=en"
     },
     {
+      "package": "com.bbva.bbvacontigo",
+      "label": "BBVA Spain | Online Banking",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bbva.bbvacontigo&gl=MX&hl=en"
+    },
+    {
       "package": "com.mychime.waveremit.app",
       "label": "Sendwave Wallet",
       "category": "banking",
@@ -91,6 +101,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.wondershare.mobiletrans&gl=MX&hl=en"
+    },
+    {
+      "package": "com.wotransfer.pandaremit",
+      "label": "Panda Remit: Send from US",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wotransfer.pandaremit&gl=MX&hl=en"
     },
     {
       "package": "com.xe.currency",
