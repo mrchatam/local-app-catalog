@@ -31,6 +31,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.taxime.client&gl=JP&hl=en"
+    },
+    {
+      "package": "jp.co.itforce.yobuzo",
+      "label": "個人・家族で介護タクシーがよべる予約アプリ「よぶぞー」",
+      "category": "rideshare",
+      "country": "JP",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=jp.co.itforce.yobuzo&gl=JP&hl=en"
     }
   ]
 }

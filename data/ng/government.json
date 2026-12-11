@@ -3,6 +3,16 @@
   "category": "government",
   "apps": [
     {
+      "package": "com.appxy.tinyscanner",
+      "label": "Tiny Scanner - PDF Scanner App",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.appxy.tinyscanner&gl=NG&hl=en"
+    },
+    {
       "package": "com.surfshark.vpnclient.android",
       "label": "Surfshark: Secure VPN service",
       "category": "government",
@@ -21,6 +31,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp&gl=NG&hl=en"
+    },
+    {
+      "package": "com.wsandroid.suite",
+      "label": "McAfee: Stay Secure & Private",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wsandroid.suite&gl=NG&hl=en"
     },
     {
       "package": "mega.privacy.android.app",
