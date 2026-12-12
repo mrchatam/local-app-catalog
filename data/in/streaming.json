@@ -23,6 +23,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.google.android.videos&gl=IN&hl=en"
     },
     {
+      "package": "com.mars.newatch",
+      "label": "NEWBO OTT: Movies & Series",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mars.newatch&gl=IN&hl=en"
+    },
+    {
       "package": "com.netflix.ninja",
       "label": "Netflix",
       "category": "streaming",
@@ -31,6 +41,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.netflix.ninja&gl=IN&hl=en"
+    },
+    {
+      "package": "com.sonyliv",
+      "label": "Sony LIV: Sports & Entmt",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.sonyliv&gl=IN&hl=en"
     },
     {
       "package": "com.suntv.sunnxt",
@@ -51,6 +71,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-09-30",
       "evidence": "https://play.google.com/store/apps/details?id=com.tatasky.binge&gl=IN&hl=en"
+    },
+    {
+      "package": "com.viewlift.hoichoi",
+      "label": "hoichoi - Movies & Web Series",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.viewlift.hoichoi&gl=IN&hl=en"
     },
     {
       "package": "tv.accedo.airtel.wynk",

@@ -93,6 +93,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.wondershare.mobiletrans&gl=MX&hl=en"
     },
     {
+      "package": "com.wotransfer.pandaremit",
+      "label": "Panda Remit: Send from US",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wotransfer.pandaremit&gl=MX&hl=en"
+    },
+    {
       "package": "com.xe.currency",
       "label": "Xe Money Transfer & Currency",
       "category": "banking",
