@@ -1,0 +1,18 @@
+{
+  "country": "RU",
+  "category": "rideshare",
+  "apps": [
+    {
+      "package": "lime.taxi.key.id192_2",
+      "label": "Волна — заказ такси и доставка",
+      "category": "rideshare",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-15",
+      "evidence": "https://www.rustore.ru/catalog/app/lime.taxi.key.id192_2",
+      "store": "rustore",
+      "verified_at": "2026-12-15"
+    }
+  ]
+}
