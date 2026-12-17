@@ -3,6 +3,16 @@
   "category": "rideshare",
   "apps": [
     {
+      "package": "app.hippotaxi.bg",
+      "label": "Hippo Taxi",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-17",
+      "evidence": "https://play.google.com/store/apps/details?id=app.hippotaxi.bg&gl=KR&hl=en"
+    },
+    {
       "package": "com.cabonline.fixutaxi",
       "label": "FixuTaxi",
       "category": "rideshare",
@@ -11,6 +21,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.cabonline.fixutaxi&gl=KR&hl=en"
+    },
+    {
+      "package": "com.eaglefleet.redtaxi",
+      "label": "RedTaxi: Book Cab, Auto & Bike",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.eaglefleet.redtaxi&gl=KR&hl=en"
     },
     {
       "package": "com.grabtaxi.passenger",
