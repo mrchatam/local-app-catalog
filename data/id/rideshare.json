@@ -41,6 +41,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.maleo.ojollife&gl=ID&hl=en"
+    },
+    {
+      "package": "com.ojekuser.app",
+      "label": "OJEK – Ojek Online Nusantara",
+      "category": "rideshare",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-18",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ojekuser.app&gl=ID&hl=en"
     }
   ]
 }
