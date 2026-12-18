@@ -43,6 +43,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.flipkart.android&gl=EG&hl=en"
     },
     {
+      "package": "com.inditex.zara",
+      "label": "Zara",
+      "category": "shopping",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-18",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inditex.zara&gl=EG&hl=en"
+    },
+    {
       "package": "com.meesho.supply",
       "label": "Meesho: Online Shopping App",
       "category": "shopping",
@@ -101,6 +111,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=EG&hl=en"
+    },
+    {
+      "package": "za.co.makro.shopping",
+      "label": "Makro Online Shopping",
+      "category": "shopping",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-18",
+      "evidence": "https://play.google.com/store/apps/details?id=za.co.makro.shopping&gl=EG&hl=en"
     }
   ]
 }
