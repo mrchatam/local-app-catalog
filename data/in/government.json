@@ -3,6 +3,16 @@
   "category": "government",
   "apps": [
     {
+      "package": "com.adhaar.bsa",
+      "label": "Beneficiary Satyapan App - BSA",
+      "category": "government",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.adhaar.bsa&gl=IN&hl=en"
+    },
+    {
       "package": "com.cv.docscanner",
       "label": "Document Scanner - PDF Creator",
       "category": "government",
@@ -21,6 +31,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.hashcove.thecove&gl=IN&hl=en"
+    },
+    {
+      "package": "com.narendramodiapp",
+      "label": "Narendra Modi App",
+      "category": "government",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.narendramodiapp&gl=IN&hl=en"
+    },
+    {
+      "package": "dell.com.allindiaitr",
+      "label": "All India ITR, Tax Filing App",
+      "category": "government",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=dell.com.allindiaitr&gl=IN&hl=en"
     },
     {
       "package": "in.gov.ecourts.eCourtsServices",
