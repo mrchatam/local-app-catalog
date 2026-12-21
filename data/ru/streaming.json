@@ -15,6 +15,18 @@
       "verified_at": "2026-10-07"
     },
     {
+      "package": "kg.etnomedia",
+      "label": "Этномедиа - фильмы, сериалы",
+      "category": "streaming",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://www.rustore.ru/catalog/app/kg.etnomedia",
+      "store": "rustore",
+      "verified_at": "2026-12-21"
+    },
+    {
       "package": "ru.rt.video.app.mobile",
       "label": "Wink",
       "category": "streaming",
@@ -25,6 +37,18 @@
       "evidence": "https://www.rustore.ru/catalog/app/ru.rt.video.app.mobile",
       "store": "rustore",
       "verified_at": "2026-10-07"
+    },
+    {
+      "package": "ru.tvigle.tvigleapp",
+      "label": "Tvigle: Кинотеатр онлайн. ТВ",
+      "category": "streaming",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://www.rustore.ru/catalog/app/ru.tvigle.tvigleapp",
+      "store": "rustore",
+      "verified_at": "2026-12-21"
     }
   ]
 }

@@ -3,6 +3,26 @@
   "category": "wallet",
   "apps": [
     {
+      "package": "com.erkoft74.cuzdan",
+      "label": "Cüzdan: Expense Tracker",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.erkoft74.cuzdan&gl=TR&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=TR&hl=en"
+    },
+    {
       "package": "com.marcotardanico.wallyfor",
       "label": "Wallyfor",
       "category": "wallet",
@@ -31,6 +51,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.naviapp&gl=TR&hl=en"
+    },
+    {
+      "package": "com.oppi.wallet",
+      "label": "Oppi: Crypto Wallet & Card",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.oppi.wallet&gl=TR&hl=en"
     },
     {
       "package": "com.techlogix.mobilinkcustomer",

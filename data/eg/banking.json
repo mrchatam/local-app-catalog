@@ -3,6 +3,16 @@
   "category": "banking",
   "apps": [
     {
+      "package": "com.UltraGamesEntertainment.DepositMoney",
+      "label": "Deposit Money: Bank Simulator",
+      "category": "banking",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.UltraGamesEntertainment.DepositMoney&gl=EG&hl=en"
+    },
+    {
       "package": "com.aiBank.RetailMobile",
       "label": "Bank NXT Mobile",
       "category": "banking",
@@ -21,6 +31,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.doublefun.moneyflow&gl=EG&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "banking",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=EG&hl=en"
     },
     {
       "package": "com.luckyskeletonstudios.idlebanktycoon",
