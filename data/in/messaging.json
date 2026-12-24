@@ -23,6 +23,26 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.dating.for.all&gl=IN&hl=en"
     },
     {
+      "package": "com.gagasoft.ranchat",
+      "label": "Random Chat - Stranger Chat",
+      "category": "messaging",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gagasoft.ranchat&gl=IN&hl=en"
+    },
+    {
+      "package": "com.innovate.IndiaSocial",
+      "label": "Indian Dating: Meet Singles",
+      "category": "messaging",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.innovate.IndiaSocial&gl=IN&hl=en"
+    },
+    {
       "package": "com.mychatclub.mcc",
       "label": "MyChatClub: Social Platform",
       "category": "messaging",
