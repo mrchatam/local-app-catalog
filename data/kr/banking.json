@@ -3,6 +3,16 @@
   "category": "banking",
   "apps": [
     {
+      "package": "co.kr.bankmall.appv3",
+      "label": "뱅크몰 - 227개 금융사 대출비교 필수앱",
+      "category": "banking",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=co.kr.bankmall.appv3&gl=KR&hl=en"
+    },
+    {
       "package": "com.kbstar.kbbank",
       "label": "KB Star Banking",
       "category": "banking",
