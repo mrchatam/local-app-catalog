@@ -140,6 +140,12 @@ test("a definite available answer becomes data, with evidence-appropriate confid
     assert.equal(doc.apps[0].added_by, "@local-app-catalog");
     const report = JSON.parse(readFileSync(path.join(dir, "report.json"), "utf8"));
     assert.equal(report.insertions.length, 1);
+    const index = JSON.parse(readFileSync(path.join(dir, "data/index.json"), "utf8"));
+    assert.equal(
+      index.updated,
+      new Date().toISOString().slice(0, 10),
+      "an applying run bumps index.updated so the registry date never lags added_at",
+    );
     assert.equal(report.applied, true);
   } finally {
     rmSync(dir, { recursive: true, force: true });

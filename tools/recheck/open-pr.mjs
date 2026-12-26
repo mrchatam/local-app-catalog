@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 /**
  * Publish the nightly bot writes: commit what the nightly tool just wrote into
- * data/, push it to a branch, and open (or leave alone) the PR.
+ * data/, push it to the rolling branch, open or update its PR, and (with
+ * --auto-merge) merge that PR once the in-job tests/validation have passed.
+ * The PR is the audit record; a failed merge leaves it open and the next
+ * night updates the same PR instead of opening another one.
  *
  * Two kinds share this script:
  *   recheck (default)  demotions from tools/recheck - report carries `demotions`
@@ -30,12 +33,16 @@ import { pathToFileURL } from "node:url";
 import { UsageError, need, usageGuard } from "../lib/args.mjs";
 
 const USAGE = `usage: node tools/recheck/open-pr.mjs --branch <name> --base <ref> --report <file>
-       [--kind recheck|update] [--quiet]
+       [--kind recheck|update] [--auto-merge] [--publish-workflow <file>] [--quiet]
 
 Commit the entries the nightly tool just wrote into data/, push them to
 --branch, and open or update the PR against --base. The PR title quotes the
 count from --report - the same file the nightly tool ran from - so the title
-can never disagree with the diff.
+can never disagree with the diff. With --auto-merge the PR is squash-merged
+(and its branch deleted) after publishing; a merge failure only warns, so
+the rolling PR stays open for the next night. --publish-workflow dispatches
+that workflow after a successful merge, because a merge made with
+GITHUB_TOKEN does not trigger push workflows such as publish-daily.
 
 Exit codes
   0  PR opened or updated, or there was nothing to publish
@@ -56,12 +63,7 @@ Co-Authored-By: Codebuff <noreply@codebuff.com>`,
 
 Each demotion below is backed by a definite "not available" answer from the
 country-scoped store that originally vouched for the entry. Rows move
-\`verified\` -> \`legacy\`; they are not deleted.
-
-Please review the diff. A maintainer should spot-check anything surprising
-before merging.
-
-Generated with Codebuff.`,
+\`verified\` -> \`legacy\`; they are not deleted.`,
     title: (n) => `Nightly recheck: demote ${n} entries`,
     countKey: "demotions",
   },
@@ -79,12 +81,7 @@ Co-Authored-By: Codebuff <noreply@codebuff.com>`,
 
 Each insertion is backed by a definite "available" answer recorded in the
 update report. Nominations with no definite answer were not inserted; they
-are retried on the next nightly run.
-
-Please review the diff. A maintainer should spot-check anything surprising
-before merging.
-
-Generated with Codebuff.`,
+are retried on the next nightly run.`,
     title: (n) => `Nightly update: add ${n} entries`,
     countKey: "insertions",
   },
@@ -94,7 +91,15 @@ Generated with Codebuff.`,
 const PROTECTED = new Set(["main", "master", "HEAD"]);
 
 function parseArgs(argv) {
-  const opts = { branch: null, base: null, report: null, kind: "recheck", quiet: false };
+  const opts = {
+    branch: null,
+    base: null,
+    report: null,
+    kind: "recheck",
+    autoMerge: false,
+    publishWorkflow: null,
+    quiet: false,
+  };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     switch (arg) {
@@ -109,6 +114,12 @@ function parseArgs(argv) {
         break;
       case "--kind":
         opts.kind = need(arg, argv[++i]);
+        break;
+      case "--auto-merge":
+        opts.autoMerge = true;
+        break;
+      case "--publish-workflow":
+        opts.publishWorkflow = need(arg, argv[++i]);
         break;
       case "--quiet":
         opts.quiet = true;
@@ -127,6 +138,9 @@ function parseArgs(argv) {
   if (!opts.report) throw new UsageError("--report is required");
   if (!(opts.kind in MESSAGES)) {
     throw new UsageError(`--kind must be one of ${Object.keys(MESSAGES).join(", ")}, got "${opts.kind}"`);
+  }
+  if (opts.publishWorkflow && !opts.autoMerge) {
+    throw new UsageError("--publish-workflow only makes sense with --auto-merge");
   }
   // The push is forced, so a mistyped --branch that lands on the trunk would
   // rewrite the trunk. Refuse before touching the remote.
@@ -185,6 +199,111 @@ export function pushArgs({ branch, remoteSha }) {
     : ["push", "origin", ref];
 }
 
+/**
+ * Entries in the rolling PR as a whole, counted from its diff against the
+ * base: added `"package"` lines for insertions, added `"confidence":
+ * "legacy"` lines for demotions. Tonight's report only counts tonight, so a
+ * PR that survived a failed merge would otherwise keep a title that
+ * understates it. Returns 0 when the base ref is unavailable locally; the
+ * caller falls back to the report count.
+ */
+function cumulativeCount({ kind, base }) {
+  const pattern =
+    kind === "update" ? /^\+\s*"package":/ : /^\+\s*"confidence":\s*"legacy"/;
+  for (const ref of [`refs/remotes/origin/${base}`, base]) {
+    const result = run("git", ["diff", "--unified=0", `${ref}...HEAD`, "--", "data"]);
+    if (result.status === 0) {
+      return result.stdout.split("\n").filter((line) => pattern.test(line)).length;
+    }
+  }
+  return 0;
+}
+
+function prBody(message, { autoMerge }) {
+  const closing = autoMerge
+    ? [
+        "This PR is the audit record for tonight's run. The nightly job already",
+        "ran the unit tests and catalog validation on this exact tree, so it is",
+        "merged automatically; spot-check after the fact and revert anything",
+        "surprising. If the merge fails, this PR stays open and the next night",
+        "updates it instead of opening another one.",
+      ]
+    : [
+        "Please review the diff. A maintainer should spot-check anything surprising",
+        "before merging.",
+      ];
+  return `${message.body}\n\n${closing.join("\n")}\n\nGenerated with Codebuff.\n`;
+}
+
+/**
+ * Squash-merge the rolling PR and delete its branch. Failure is a warning,
+ * never a job failure: the PR stays open, prepare-branch.mjs checks it out
+ * again tomorrow night, and tonight's entries are preserved in it. A
+ * successful merge optionally dispatches the publish workflow, because a
+ * merge made with GITHUB_TOKEN does not trigger push workflows.
+ */
+function tryAutoMerge(opts) {
+  if (!opts.autoMerge) return false;
+  const view = run("gh", ["pr", "view", opts.branch, "--json", "state"]);
+  let state = null;
+  try {
+    state = JSON.parse(view.stdout)?.state ?? null;
+  } catch {
+    state = null;
+  }
+  if (view.status !== 0 || state !== "OPEN") {
+    if (!opts.quiet) console.log(`no open PR for ${opts.branch}; nothing to auto-merge`);
+    return false;
+  }
+  // Detach so `gh pr merge --delete-branch` can delete the local rolling
+  // branch too; it cannot delete the branch that is checked out.
+  git(["checkout", "--quiet", "--detach", "HEAD"]);
+  const merge = run("gh", ["pr", "merge", opts.branch, "--squash", "--delete-branch"]);
+  if (merge.status !== 0) {
+    const detail = `${merge.stdout}\n${merge.stderr}`.trim();
+    console.log(
+      `::warning::auto-merge of the ${opts.branch} PR failed (${merge.status}): ${detail}\n` +
+        "The PR stays open and the next nightly run will update it.",
+    );
+    return false;
+  }
+  if (!opts.quiet) console.log(`auto-merged PR for ${opts.branch}`);
+  if (opts.publishWorkflow) {
+    const dispatch = run("gh", [
+      "workflow",
+      "run",
+      opts.publishWorkflow,
+      "--ref",
+      opts.base,
+    ]);
+    if (dispatch.status !== 0) {
+      const detail = `${dispatch.stdout}\n${dispatch.stderr}`.trim();
+      console.log(
+        `::warning::merged, but dispatching ${opts.publishWorkflow} failed (${dispatch.status}): ${detail}\n` +
+          "The release branch will refresh on the next data push to the base branch.",
+      );
+    } else if (!opts.quiet) {
+      console.log(`dispatched ${opts.publishWorkflow} on ${opts.base}`);
+    }
+  }
+  return true;
+}
+
+/**
+ * Push the rolling branch when prepare-branch.mjs merged the base into it
+ * locally but tonight's tool then changed nothing. Without this, the merge
+ * commit that makes the rolling PR mergeable again would die with the
+ * runner and every following night would retry the same unmergeable head.
+ */
+function pushRollingHeadIfAhead(opts) {
+  if (git(["rev-parse", "--abbrev-ref", "HEAD"]) !== opts.branch) return;
+  const ref = `refs/heads/${opts.branch}`;
+  const remoteSha = git(["ls-remote", "origin", ref]).split(/\s+/)[0] ?? "";
+  if (!remoteSha || remoteSha === git(["rev-parse", "HEAD"])) return;
+  git(pushArgs({ branch: opts.branch, remoteSha }));
+  if (!opts.quiet) console.log(`pushed prepared ${opts.branch} (was ${remoteSha.slice(0, 12)})`);
+}
+
 async function main() {
   const opts = usageGuard(USAGE, 3, () => parseArgs(process.argv.slice(2)));
 
@@ -193,6 +312,10 @@ async function main() {
   const dirty = git(["status", "--porcelain", "--untracked-files=no"]);
   if (!dirty) {
     if (!opts.quiet) console.log("no changes after --apply; nothing to publish");
+    // Nothing new tonight, but a rolling PR whose merge failed on an earlier
+    // night may still be waiting; retry it instead of leaving it stranded.
+    if (opts.autoMerge) pushRollingHeadIfAhead(opts);
+    tryAutoMerge(opts);
     return;
   }
 
@@ -211,9 +334,11 @@ async function main() {
     // Base the new commit on the branch's existing tip, not on the default
     // branch's HEAD. Without this the commit is a sibling of yesterday's one
     // and the forced push below *discards* it. A soft reset moves only the
-    // branch ref - the demotions are still sitting unstaged in the working
-    // tree - so there is nothing to conflict with, and the push becomes a
-    // genuine fast-forward.
+    // branch ref - tonight's changes are still sitting unstaged in the
+    // working tree - so there is nothing to conflict with, and the push
+    // becomes a genuine fast-forward. This preserves history, not content:
+    // the workflows run prepare-branch.mjs first so tonight's tree already
+    // contains any unmerged rolling work.
     git(["fetch", "--quiet", "origin", ref]);
     git(["reset", "--soft", "FETCH_HEAD"]);
   }
@@ -223,7 +348,7 @@ async function main() {
     const messageFile = path.join(scratch, "commit-msg.txt");
     const bodyFile = path.join(scratch, "pr-body.md");
     writeFileSync(messageFile, `${message.commit}\n`);
-    writeFileSync(bodyFile, `${message.body}\n`);
+    writeFileSync(bodyFile, prBody(message, opts));
 
     // Only data/ is staged: recheck.json is scratch and must not ship.
     git(["add", "data"]);
@@ -234,9 +359,13 @@ async function main() {
       if (!opts.quiet) {
         console.log(`no changes beyond ${opts.branch}; nothing to publish`);
       }
+      tryAutoMerge(opts);
       return;
     }
     git(["commit", "-F", messageFile]);
+    // A rolling PR that survived a failed merge contains earlier nights too;
+    // its title must count the whole diff, not just tonight's report.
+    const titleCount = Math.max(count, cumulativeCount(opts));
 
     git(pushArgs({ branch: opts.branch, remoteSha }));
     if (!opts.quiet) {
@@ -251,7 +380,7 @@ async function main() {
       "pr",
       "create",
       "--title",
-      message.title(count),
+      message.title(titleCount),
       "--body-file",
       bodyFile,
       "--base",
@@ -268,9 +397,28 @@ async function main() {
         throw new Error(`gh pr create failed (${pr.status}): ${detail}`);
       }
       if (!opts.quiet) console.log(`PR for ${opts.branch} is already open; the push updated it`);
+      // Refresh title/body so a rolling PR describes its whole diff, not the
+      // night that happened to open it. Best effort: the merge below is the
+      // part that matters, and it reports its own failure.
+      const edit = run("gh", [
+        "pr",
+        "edit",
+        opts.branch,
+        "--title",
+        message.title(titleCount),
+        "--body-file",
+        bodyFile,
+      ]);
+      if (edit.status !== 0 && !opts.quiet) {
+        console.log(
+          `::warning::could not refresh the ${opts.branch} PR title/body: ${`${edit.stdout}\n${edit.stderr}`.trim()}`,
+        );
+      }
+      tryAutoMerge(opts);
       return;
     }
     if (!opts.quiet) console.log(`opened PR: ${pr.stdout.trim()}`);
+    tryAutoMerge(opts);
   } finally {
     rmSync(scratch, { recursive: true, force: true });
   }

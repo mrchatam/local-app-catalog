@@ -1,0 +1,56 @@
+{
+  "country": "VN",
+  "category": "government",
+  "apps": [
+    {
+      "package": "com.cisco.wx2.android",
+      "label": "Webex",
+      "category": "government",
+      "country": "VN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.cisco.wx2.android&gl=VN&hl=en"
+    },
+    {
+      "package": "jp.ne.ibis.ibispaintx.app",
+      "label": "ibis Paint X",
+      "category": "government",
+      "country": "VN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-29",
+      "evidence": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaintx.app&gl=VN&hl=en"
+    },
+    {
+      "package": "vn.com.encapital.arrow",
+      "label": "Entrade X by DNSE: Stocks",
+      "category": "government",
+      "country": "VN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-27",
+      "evidence": "https://play.google.com/store/apps/details?id=vn.com.encapital.arrow&gl=VN&hl=en"
+    },
+    {
+      "package": "vn.com.vetc.app",
+      "label": "VETC",
+      "category": "government",
+      "country": "VN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-25",
+      "evidence": "https://play.google.com/store/apps/details?id=vn.com.vetc.app&gl=VN&hl=en"
+    },
+    {
+      "package": "vn.com.vndirect.stocks",
+      "label": "VNDIRECT DGO: Wealth Building",
+      "category": "government",
+      "country": "VN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-30",
+      "evidence": "https://play.google.com/store/apps/details?id=vn.com.vndirect.stocks&gl=VN&hl=en"
+    }
+  ]
+}

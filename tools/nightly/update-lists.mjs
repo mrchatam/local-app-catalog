@@ -34,7 +34,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
 import { UsageError, need, needInt, usageGuard } from "../lib/args.mjs";
-import { REPO_ROOT, authoritativeStoresFor } from "../lib/paths.mjs";
+import { REPO_ROOT, activeDataDir, authoritativeStoresFor } from "../lib/paths.mjs";
 import { loadRepo } from "../lib/load.mjs";
 import { loadCatalog, normalizeEntry, stageEntry, validateEntry } from "../curate/lib.mjs";
 
@@ -299,6 +299,17 @@ async function main() {
   report.deferred.sort((a, b) => byKey(a).localeCompare(byKey(b)));
 
   if (opts.apply) {
+    if (report.insertions.length) {
+      // Keep the registry date honest: the validator warns when index.updated
+      // lags the newest added_at, and a nightly insertion is exactly the
+      // moment it would start lagging.
+      const indexFile = path.join(activeDataDir(), "index.json");
+      const index = JSON.parse(readFileSync(indexFile, "utf8"));
+      if (!index.updated || index.updated < today) {
+        index.updated = today;
+        writeFileSync(indexFile, `${JSON.stringify(index, null, 2)}\n`);
+      }
+    }
     for (const { country, category, entry } of report.insertions) {
       stageEntry(entry, { apply: true });
       const bucket = (report.by_country[country] ??= { inserted: 0, files: new Set() });
