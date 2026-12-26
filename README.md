@@ -67,7 +67,7 @@ on the Releases page, each byte-for-byte reproducible from its commit:
 - `SHA256SUMS` — every artifact's hash in `sha256sum -c` format.
 
 **Always-latest, stable URLs.** A rolling `release` branch is republished
-automatically after every reviewed data merge (the model Chocolate4U's
+automatically after every data merge to `main` (the model Chocolate4U's
 Iran-v2ray-rules uses for its geo files), so clients that want fresh data
 daily without pinning a tag can hard-code:
 
@@ -76,9 +76,10 @@ curl -LO https://raw.githubusercontent.com/mrchatam/local-app-catalog/release/di
 curl -LO https://cdn.jsdelivr.net/gh/mrchatam/local-app-catalog@release/dist/catalog-ir.json
 ```
 
-The branch always mirrors the newest reviewed dataset; a dated tag freezes a
-version. Everything on the `release` branch has already passed review and CI —
-nightly changes land there only through a merged PR, never directly.
+The branch always mirrors the newest merged dataset; a dated tag freezes a
+version. Nightly changes land there only through a merged PR, never by a
+direct push: each nightly kind owns one rolling PR that is auto-merged after
+the job's own tests and validation pass on that exact tree (see Freshness).
 
 A country bundle looks like this (see `tools/lib/bundle.mjs` for the source of
 truth — `format` is the bundle format version, independent of the data version):
@@ -132,9 +133,17 @@ npm run curate:cli -- --help   # headless, scriptable
 
 ## Freshness: the dataset updates itself daily
 
-Two nightly workflows keep `data/` current — both open PRs, neither pushes to
-`main` directly, and both fail with an **inconclusive** report rather than a
-wrong fact when a runner is throttled:
+Two nightly workflows keep `data/` current — neither pushes to `main`
+directly, and both fail with an **inconclusive** report rather than a wrong
+fact when a runner is throttled. Each owns a single rolling branch and PR
+(`nightly/data-update`, `nightly/recheck`): the job runs the unit tests and
+catalog validation on the exact tree it produced, then auto-merges the PR.
+The PR is the audit record, not a human review gate — spot-check after the
+fact and revert anything surprising. If a merge fails, that one PR stays
+open and the next night checks it out, merges latest `main` into it, and
+updates it instead of opening another. (Date-named branches with a human
+merge gate piled up 77 unmerged PRs in Oct–Dec 2026; that is the failure
+this design replaces.)
 
 - **[`.github/workflows/recheck.yml`](.github/workflows/recheck.yml) — prune.**
   Re-checks every `verified` entry against the country-scoped store that
@@ -148,7 +157,7 @@ wrong fact when a runner is throttled:
   never inserted — they are retried the next night. Insertions go through
   `tools/curate`, so schema, ordering, duplicates and global-conflicts are
   enforced by the same code CI uses on your PR, and the nightly diff is capped
-  so a review stays reviewable.
+  so one night stays bounded and auditable.
 
 So a consumer just pins the latest `v*` release (or `main`) and the per-country
 bundles stay current without anyone maintaining them by hand.
