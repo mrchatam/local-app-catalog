@@ -63,6 +63,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.rapido.passenger&gl=UA&hl=en"
     },
     {
+      "package": "com.taxiua.app",
+      "label": "Tаксі UA. Прямі знижки на АЗК",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-26",
+      "evidence": "https://play.google.com/store/apps/details?id=com.taxiua.app&gl=UA&hl=en"
+    },
+    {
       "package": "kz.nidge.tez_taxi.tez_taxi",
       "label": "Tez Taxi: заказывай своё такси",
       "category": "rideshare",
