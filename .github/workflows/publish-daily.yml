@@ -7,10 +7,12 @@ name: publish-daily
 #   raw:      https://raw.githubusercontent.com/mrchatam/local-app-catalog/release/dist/catalog-<cc>.json
 #   jsDelivr: https://cdn.jsdelivr.net/gh/mrchatam/local-app-catalog@release/dist/catalog-<cc>.json
 #
-# We keep what their model gives up: nothing reaches the `release` branch until
-# the nightly PR has been reviewed and merged to main. This workflow runs on
-# that merge, so the branch always mirrors the latest reviewed dataset within
-# minutes.
+# We keep what their model gives up: nothing reaches the `release` branch
+# until it has been merged to main. Nightly PRs auto-merge after their
+# in-job tests/validation and dispatch this workflow explicitly (a merge
+# made with GITHUB_TOKEN does not trigger push workflows); human merges
+# trigger it by push. Either way the branch mirrors the latest merged
+# dataset within minutes.
 #
 # It also publishes the dated, checksummed GitHub Release for the day (the step
 # release.yml does for hand-pushed tags) and deletes nightly/* branches whose
@@ -50,7 +52,7 @@ jobs:
           npm test
           npm run validate
 
-      - name: Determine the dataset version (UTC date of the reviewed commit)
+      - name: Determine the dataset version (UTC date of the merged commit)
         id: tag
         run: |
           # The tag names the commit, like release.yml: the dataset version is
@@ -104,14 +106,14 @@ jobs:
           fi
           printf '%s\n' \
             "Daily dataset release. Stable URLs that always track the latest" \
-            "reviewed data (this branch, not necessarily this tag):" \
+            "merged data (this branch, not necessarily this tag):" \
             "" \
             "- https://raw.githubusercontent.com/mrchatam/local-app-catalog/release/dist/catalog-<cc>.json" \
             "- https://cdn.jsdelivr.net/gh/mrchatam/local-app-catalog@release/dist/catalog-<cc>.json" \
             "" \
             "Pin THIS tag's assets to freeze a version; verify with" \
             "\`sha256sum -c SHA256SUMS\`. Data is ODbL. Tooling is MIT." > /tmp/notes.md
-          # --target pins the tag to this exact reviewed commit; without it a
+          # --target pins the tag to this exact merged commit; without it a
           # racing push could move default-branch head between build and tag.
           gh release create "$TAG" dist/* \
             --target "$GITHUB_SHA" \
@@ -119,9 +121,10 @@ jobs:
             --notes-file /tmp/notes.md
 
       - name: Delete nightly branches with no open PR
-        # nightly/data-<date> branches are review vehicles. One exists per date
-        # and is reused while its PR is open; once the PR merges (or a newer
-        # night superseded it), the branch is noise - its history lives on main.
+        # Nightly branches are PR vehicles: the two rolling branches
+        # (nightly/data-update, nightly/recheck) plus any legacy date-named
+        # ones. Once a branch's PR is no longer open the branch is noise -
+        # its history lives on main.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

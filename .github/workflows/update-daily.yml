@@ -2,7 +2,11 @@ name: nightly-update
 
 # The write half of the nightly automation (recheck.yml is the prune half):
 # discover nominations from the stores, check each one's availability, insert
-# the entries a store actually answered for, and open a PR with the diff.
+# the entries a store actually answered for, and publish them through the
+# single rolling nightly/data-update PR, which is auto-merged after the
+# in-job tests/validation pass. The PR is the audit record. A failed merge
+# leaves that one PR open and the next night updates it - date-named
+# branches used to pile up 77 unmerged PRs (Oct-Dec 2026).
 #
 # What becomes data, and what does not:
 #   available + country-scoped store -> verified (store + verified_at recorded)
@@ -12,8 +16,9 @@ name: nightly-update
 # Insertions go through tools/curate, so schema, ordering, duplicate and
 # global-conflict rules are the same ones CI enforces on every pull request.
 # Already-listed candidates are skipped before any store is probed, and the
-# nightly diff is capped (tools/nightly defaults to 100) so a review stays
-# reviewable; deferred candidates are picked up the following night.
+# nightly diff is capped (tools/nightly defaults to 100) so one night stays
+# bounded and auditable; deferred candidates are picked up the following
+# night.
 on:
   schedule:
     - cron: "43 2 * * *" # 02:43 UTC daily; recheck runs at 03:17
@@ -22,6 +27,9 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  # Dispatch publish-daily after the auto-merge: a merge made with
+  # GITHUB_TOKEN does not trigger push workflows.
+  actions: write
 
 concurrency:
   group: nightly-update
@@ -32,11 +40,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: prepare-branch merges main into the rolling
+          # branch, which needs their merge base.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
+
+      # Start from the unmerged rolling branch (if a previous auto-merge
+      # failed) with latest main merged in, so already-listed checks and
+      # insertions build on it instead of dropping its entries.
+      - name: Prepare the rolling nightly branch
+        run: |
+          node tools/recheck/prepare-branch.mjs \
+            --branch nightly/data-update \
+            --base "$GITHUB_REF_NAME"
 
       - uses: actions/setup-python@v5
         with:
@@ -68,15 +89,19 @@ jobs:
           npm run validate
 
       # Same publish path as the recheck PR - one script, one test rig: the
-      # branch is fast-forwarded (never force-reset) and the title quotes the
-      # report the insertions were verified from.
-      - name: Open or update the nightly data PR
-        if: steps.update.outputs.insertions != '0'
+      # rolling branch is fast-forwarded (never force-reset), the title
+      # quotes the report the insertions were verified from, and the PR is
+      # auto-merged because the step above already validated this tree.
+      # Runs even with zero insertions so a rolling PR whose merge failed on
+      # an earlier night is retried instead of stranded.
+      - name: Publish and auto-merge the nightly data PR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           node tools/recheck/open-pr.mjs \
             --kind update \
-            --branch "nightly/data-$(date -u +%Y-%m-%d)" \
+            --branch nightly/data-update \
             --base "$GITHUB_REF_NAME" \
-            --report update-report.json
+            --report update-report.json \
+            --auto-merge \
+            --publish-workflow publish-daily.yml
