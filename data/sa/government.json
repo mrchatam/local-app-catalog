@@ -1,0 +1,26 @@
+{
+  "country": "SA",
+  "category": "government",
+  "apps": [
+    {
+      "package": "com.lenovo.anyshare.gps",
+      "label": "SHAREit: Transfer, Share Files",
+      "category": "government",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.lenovo.anyshare.gps&gl=SA&hl=en"
+    },
+    {
+      "package": "com.miniclip.agar.io",
+      "label": "Agar.io",
+      "category": "government",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.miniclip.agar.io&gl=SA&hl=en"
+    }
+  ]
+}
