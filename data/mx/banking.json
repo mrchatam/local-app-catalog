@@ -3,6 +3,16 @@
   "category": "banking",
   "apps": [
     {
+      "package": "cn.xender",
+      "label": "Xender - Quick Share, Transfer",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=cn.xender&gl=MX&hl=en"
+    },
+    {
       "package": "com.acemoneytransfer.android",
       "label": "ACE Money Transfer Send Money",
       "category": "banking",
@@ -11,6 +21,36 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.acemoneytransfer.android&gl=MX&hl=en"
+    },
+    {
+      "package": "com.bbva.bbvacontigo",
+      "label": "BBVA Spain | Online Banking",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bbva.bbvacontigo&gl=MX&hl=en"
+    },
+    {
+      "package": "com.global66.cards",
+      "label": "Global66: Tu Cuenta Global",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.global66.cards&gl=MX&hl=en"
+    },
+    {
+      "package": "com.moneybookers.skrillpayments.neteller",
+      "label": "Neteller – Fast Payments",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-14",
+      "evidence": "https://play.google.com/store/apps/details?id=com.moneybookers.skrillpayments.neteller&gl=MX&hl=en"
     },
     {
       "package": "com.mychime.waveremit.app",
@@ -63,6 +103,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.sec.android.easyMover&gl=MX&hl=en"
     },
     {
+      "package": "com.tenorshare.transfer",
+      "label": "iCareFone Transfer to iPhone",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tenorshare.transfer&gl=MX&hl=en"
+    },
+    {
       "package": "com.topremit.topremit",
       "label": "Topremit: Money Transfer",
       "category": "banking",
@@ -93,6 +143,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.wondershare.mobiletrans&gl=MX&hl=en"
     },
     {
+      "package": "com.wotransfer.pandaremit",
+      "label": "Panda Remit: Send from US",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wotransfer.pandaremit&gl=MX&hl=en"
+    },
+    {
       "package": "com.xe.currency",
       "label": "Xe Money Transfer & Currency",
       "category": "banking",
@@ -101,6 +161,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.xe.currency&gl=MX&hl=en"
+    },
+    {
+      "package": "creditoexpress.mxprestamo",
+      "label": "Crédito Express-Dinero rápido",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-04",
+      "evidence": "https://play.google.com/store/apps/details?id=creditoexpress.mxprestamo&gl=MX&hl=en"
+    },
+    {
+      "package": "in.wsfx.smartfx",
+      "label": "GlobalPay: Forex & Remittance",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=in.wsfx.smartfx&gl=MX&hl=en"
     },
     {
       "package": "mx.com.bancoazteca.bazdigitalmovil",
