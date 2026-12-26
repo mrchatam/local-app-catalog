@@ -1,0 +1,761 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "UA",
+  "categories": [
+    "banking",
+    "government",
+    "messaging",
+    "rideshare",
+    "shopping",
+    "streaming",
+    "telecom",
+    "wallet"
+  ],
+  "counts": {
+    "entries": 63,
+    "active_entries": 63,
+    "legacy_entries": 0,
+    "categories": 8,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "br.com.intermedium",
+      "com.bKash.customerapp",
+      "com.bbva.bbvacontigo",
+      "com.fuib.android.spot.online",
+      "com.khanbank.retail",
+      "com.luckyskeletonstudios.idlebanktycoon",
+      "com.vostok.bv",
+      "es.lacaixa.mobile.android.newwapicon",
+      "id.co.bri.brimo",
+      "team.opay.pay",
+      "ua.android.kredobank.prod",
+      "ua.ideabank.obank",
+      "ua.izibank.app",
+      "ua.novapay.novapaymobile",
+      "ua.privatbank.pterminal",
+      "ua.raiffeisen.myraif"
+    ],
+    "government": [
+      "helsi.me",
+      "pl.nask.mobywatel",
+      "ua.gov.armyplus.app",
+      "ua.novaposhtaa"
+    ],
+    "messaging": [
+      "com.messages.color.messenger.sms",
+      "com.ogoul.kalamtime",
+      "network.loki.messenger"
+    ],
+    "rideshare": [
+      "app.hippotaxi.bg",
+      "com.eaglefleet.redtaxi",
+      "com.gettaxi.android",
+      "com.grabtaxi.passenger",
+      "com.mobox.taxi",
+      "com.rapido.passenger",
+      "com.taxiua.app",
+      "kz.nidge.tez_taxi.tez_taxi"
+    ],
+    "shopping": [
+      "com.alibaba.intl.android.apps.poseidon",
+      "com.banggood.client",
+      "com.ebay.mobile",
+      "com.inditex.zara",
+      "com.zzkko",
+      "ru.mvm.eldo",
+      "ua.prom.b2c"
+    ],
+    "streaming": [
+      "app.ukrflix.com",
+      "com.apple.atve.androidtv.appletv",
+      "com.crunchyroll.crunchyroid",
+      "com.future.moviesByFawesomeAndroidTV",
+      "com.google.android.apps.youtube.kids",
+      "com.google.android.videos",
+      "com.imdb.mobile",
+      "com.netflix.ninja",
+      "com.netshort.abroad",
+      "com.newreading.goodreels",
+      "com.planet.imax",
+      "net.comeandsee.thechosen"
+    ],
+    "telecom": [
+      "com.kyivstar.mykyivstar",
+      "ua.vodafone.myvodafone"
+    ],
+    "wallet": [
+      "com.bitcoin.mwallet",
+      "com.blockabc.cctip",
+      "com.cards.wallet.cardsapp",
+      "com.digitalwallet.mobilecards",
+      "com.golemapps.cardwallet",
+      "com.ledger.live",
+      "com.ncwallet",
+      "com.premier.customer",
+      "com.wallet.crypto.btc.eth",
+      "com.wallet.crypto.trustapp",
+      "io.safepal.wallet"
+    ]
+  },
+  "entries": [
+    {
+      "package": "br.com.intermedium",
+      "label": "Inter: Conta, Cartão e Pix",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=br.com.intermedium&gl=UA&hl=en"
+    },
+    {
+      "package": "com.bbva.bbvacontigo",
+      "label": "BBVA Spain | Online Banking",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bbva.bbvacontigo&gl=UA&hl=en"
+    },
+    {
+      "package": "com.bKash.customerapp",
+      "label": "bKash",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-22",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bKash.customerapp&gl=UA&hl=en"
+    },
+    {
+      "package": "com.fuib.android.spot.online",
+      "label": "PUMB－Mobile Banking App",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.fuib.android.spot.online&gl=UA&hl=en"
+    },
+    {
+      "package": "com.khanbank.retail",
+      "label": "Khan Bank",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.khanbank.retail&gl=UA&hl=en"
+    },
+    {
+      "package": "com.luckyskeletonstudios.idlebanktycoon",
+      "label": "Idle Bank Tycoon: Money Empire",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-31",
+      "evidence": "https://play.google.com/store/apps/details?id=com.luckyskeletonstudios.idlebanktycoon&gl=UA&hl=en"
+    },
+    {
+      "package": "com.vostok.bv",
+      "label": "VST bank — online banking",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.vostok.bv&gl=UA&hl=en"
+    },
+    {
+      "package": "es.lacaixa.mobile.android.newwapicon",
+      "label": "CaixaBankNow・Mobile banking",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=es.lacaixa.mobile.android.newwapicon&gl=UA&hl=en"
+    },
+    {
+      "package": "id.co.bri.brimo",
+      "label": "BRImo",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-26",
+      "evidence": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&gl=UA&hl=en"
+    },
+    {
+      "package": "team.opay.pay",
+      "label": "OPay",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=team.opay.pay&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.android.kredobank.prod",
+      "label": "KredoBank",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.android.kredobank.prod&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.ideabank.obank",
+      "label": "O.Bank UA — bank online 24/7",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-26",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.ideabank.obank&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.izibank.app",
+      "label": "izibank",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.izibank.app&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.novapay.novapaymobile",
+      "label": "NovaPay",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-12",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.novapay.novapaymobile&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.privatbank.pterminal",
+      "label": "Термінал від ПриватБанку",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-01",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.privatbank.pterminal&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.raiffeisen.myraif",
+      "label": "MyRaif",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.raiffeisen.myraif&gl=UA&hl=en"
+    },
+    {
+      "package": "helsi.me",
+      "label": "Helsi",
+      "category": "government",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=helsi.me&gl=UA&hl=en"
+    },
+    {
+      "package": "pl.nask.mobywatel",
+      "label": "mObywatel",
+      "category": "government",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=pl.nask.mobywatel&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.gov.armyplus.app",
+      "label": "Армія+",
+      "category": "government",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.gov.armyplus.app&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.novaposhtaa",
+      "label": "Nova poshta (old)",
+      "category": "government",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-01",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.novaposhtaa&gl=UA&hl=en"
+    },
+    {
+      "package": "com.messages.color.messenger.sms",
+      "label": "Color Messenger: Messages, SMS",
+      "category": "messaging",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-26",
+      "evidence": "https://play.google.com/store/apps/details?id=com.messages.color.messenger.sms&gl=UA&hl=en"
+    },
+    {
+      "package": "com.ogoul.kalamtime",
+      "label": "KT Messenger",
+      "category": "messaging",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-26",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ogoul.kalamtime&gl=UA&hl=en"
+    },
+    {
+      "package": "network.loki.messenger",
+      "label": "Session - Private Messenger",
+      "category": "messaging",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=network.loki.messenger&gl=UA&hl=en"
+    },
+    {
+      "package": "app.hippotaxi.bg",
+      "label": "Hippo Taxi",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-25",
+      "evidence": "https://play.google.com/store/apps/details?id=app.hippotaxi.bg&gl=UA&hl=en"
+    },
+    {
+      "package": "com.eaglefleet.redtaxi",
+      "label": "RedTaxi: Book Cab, Auto & Bike",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.eaglefleet.redtaxi&gl=UA&hl=en"
+    },
+    {
+      "package": "com.gettaxi.android",
+      "label": "Gett- Corporate Ground Travel",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-29",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gettaxi.android&gl=UA&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=UA&hl=en"
+    },
+    {
+      "package": "com.mobox.taxi",
+      "label": "Taxi 838",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mobox.taxi&gl=UA&hl=en"
+    },
+    {
+      "package": "com.rapido.passenger",
+      "label": "Rapido: Bike-Taxi, Auto & Cabs",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-29",
+      "evidence": "https://play.google.com/store/apps/details?id=com.rapido.passenger&gl=UA&hl=en"
+    },
+    {
+      "package": "com.taxiua.app",
+      "label": "Tаксі UA. Прямі знижки на АЗК",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-26",
+      "evidence": "https://play.google.com/store/apps/details?id=com.taxiua.app&gl=UA&hl=en"
+    },
+    {
+      "package": "kz.nidge.tez_taxi.tez_taxi",
+      "label": "Tez Taxi: заказывай своё такси",
+      "category": "rideshare",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-29",
+      "evidence": "https://play.google.com/store/apps/details?id=kz.nidge.tez_taxi.tez_taxi&gl=UA&hl=en"
+    },
+    {
+      "package": "com.alibaba.intl.android.apps.poseidon",
+      "label": "Alibaba.com - B2B marketplace",
+      "category": "shopping",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&gl=UA&hl=en"
+    },
+    {
+      "package": "com.banggood.client",
+      "label": "Banggood - Online Shopping",
+      "category": "shopping",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-04",
+      "evidence": "https://play.google.com/store/apps/details?id=com.banggood.client&gl=UA&hl=en"
+    },
+    {
+      "package": "com.ebay.mobile",
+      "label": "eBay online shopping & selling",
+      "category": "shopping",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ebay.mobile&gl=UA&hl=en"
+    },
+    {
+      "package": "com.inditex.zara",
+      "label": "Zara",
+      "category": "shopping",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inditex.zara&gl=UA&hl=en"
+    },
+    {
+      "package": "com.zzkko",
+      "label": "SHEIN-Shopping Online",
+      "category": "shopping",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=UA&hl=en"
+    },
+    {
+      "package": "ru.mvm.eldo",
+      "label": "Эльдорадо: интернет магазин",
+      "category": "shopping",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=ru.mvm.eldo&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.prom.b2c",
+      "label": "Prom.ua",
+      "category": "shopping",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.prom.b2c&gl=UA&hl=en"
+    },
+    {
+      "package": "app.ukrflix.com",
+      "label": "Ukrflix — Кіно українською",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-26",
+      "evidence": "https://play.google.com/store/apps/details?id=app.ukrflix.com&gl=UA&hl=en"
+    },
+    {
+      "package": "com.apple.atve.androidtv.appletv",
+      "label": "Apple TV: Shows, Movies & More",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.apple.atve.androidtv.appletv&gl=UA&hl=en"
+    },
+    {
+      "package": "com.crunchyroll.crunchyroid",
+      "label": "Crunchyroll: Anime Streaming",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid&gl=UA&hl=en"
+    },
+    {
+      "package": "com.future.moviesByFawesomeAndroidTV",
+      "label": "Fawesome: Free Movies and TV",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.future.moviesByFawesomeAndroidTV&gl=UA&hl=en"
+    },
+    {
+      "package": "com.google.android.apps.youtube.kids",
+      "label": "YouTube Kids",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.kids&gl=UA&hl=en"
+    },
+    {
+      "package": "com.google.android.videos",
+      "label": "Google TV",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.videos&gl=UA&hl=en"
+    },
+    {
+      "package": "com.imdb.mobile",
+      "label": "IMDb: Movies & TV Shows",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.imdb.mobile&gl=UA&hl=en"
+    },
+    {
+      "package": "com.netflix.ninja",
+      "label": "Netflix",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netflix.ninja&gl=UA&hl=en"
+    },
+    {
+      "package": "com.netshort.abroad",
+      "label": "NetShort - Popular Dramas & TV",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netshort.abroad&gl=UA&hl=en"
+    },
+    {
+      "package": "com.newreading.goodreels",
+      "label": "GoodShort - Short Dramas Hub",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.newreading.goodreels&gl=UA&hl=en"
+    },
+    {
+      "package": "com.planet.imax",
+      "label": "Планета Кіно",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.planet.imax&gl=UA&hl=en"
+    },
+    {
+      "package": "net.comeandsee.thechosen",
+      "label": "The Chosen",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=net.comeandsee.thechosen&gl=UA&hl=en"
+    },
+    {
+      "package": "com.kyivstar.mykyivstar",
+      "label": "My Kyivstar",
+      "category": "telecom",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.kyivstar.mykyivstar&gl=UA&hl=en"
+    },
+    {
+      "package": "ua.vodafone.myvodafone",
+      "label": "My Vodafone UA",
+      "category": "telecom",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=ua.vodafone.myvodafone&gl=UA&hl=en"
+    },
+    {
+      "package": "com.bitcoin.mwallet",
+      "label": "Bitcoin.com: Crypto Wallet",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-04",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bitcoin.mwallet&gl=UA&hl=en"
+    },
+    {
+      "package": "com.blockabc.cctip",
+      "label": "Cwallet - Secure Crypto Wallet",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.blockabc.cctip&gl=UA&hl=en"
+    },
+    {
+      "package": "com.cards.wallet.cardsapp",
+      "label": "Wallet - Digital Wallet Card",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.cards.wallet.cardsapp&gl=UA&hl=en"
+    },
+    {
+      "package": "com.digitalwallet.mobilecards",
+      "label": "Digital Wallet and Passbook",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-14",
+      "evidence": "https://play.google.com/store/apps/details?id=com.digitalwallet.mobilecards&gl=UA&hl=en"
+    },
+    {
+      "package": "com.golemapps.cardwallet",
+      "label": "Card Wallet – Mobile Wallet",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.golemapps.cardwallet&gl=UA&hl=en"
+    },
+    {
+      "package": "com.ledger.live",
+      "label": "Ledger Wallet™ crypto app",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ledger.live&gl=UA&hl=en"
+    },
+    {
+      "package": "com.ncwallet",
+      "label": "NC Wallet: Crypto Without Fees",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ncwallet&gl=UA&hl=en"
+    },
+    {
+      "package": "com.premier.customer",
+      "label": "Premier Wallet",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.premier.customer&gl=UA&hl=en"
+    },
+    {
+      "package": "com.wallet.crypto.btc.eth",
+      "label": "IronWallet: Crypto Wallet",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.btc.eth&gl=UA&hl=en"
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "label": "Trust: Crypto & Bitcoin Wallet",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp&gl=UA&hl=en"
+    },
+    {
+      "package": "io.safepal.wallet",
+      "label": "SafePal: Crypto Wallet BTC NFT",
+      "category": "wallet",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=io.safepal.wallet&gl=UA&hl=en"
+    }
+  ]
+}

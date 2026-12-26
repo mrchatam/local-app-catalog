@@ -1,0 +1,609 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "SA",
+  "categories": [
+    "banking",
+    "government",
+    "messaging",
+    "rideshare",
+    "streaming"
+  ],
+  "counts": {
+    "entries": 50,
+    "active_entries": 50,
+    "legacy_entries": 0,
+    "categories": 5,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "com.ausmallfinancebank.amb",
+      "com.bankofbaroda.mconnect",
+      "com.bca",
+      "com.blockabc.cctip",
+      "com.bracbank.astha",
+      "com.csam.icici.bank.imobile",
+      "com.gojek.gopay",
+      "com.ledger.live",
+      "com.luckyskeletonstudios.idlebanktycoon",
+      "com.mangopayment.mangoapp",
+      "com.mobikwik_new",
+      "com.naviapp",
+      "com.ofss.fcdb.mobile.android.phone.BAE.launcher",
+      "com.rblbank.mobank",
+      "com.ruya.bank",
+      "com.techlogix.mobilinkcustomer",
+      "com.wallet.crypto.trustapp",
+      "id.dana",
+      "in.org.npci.upiapp",
+      "io.metamask",
+      "mm.com.wavemoney.wavepay",
+      "net.one97.paytm"
+    ],
+    "government": [
+      "com.lenovo.anyshare.gps",
+      "com.miniclip.agar.io"
+    ],
+    "messaging": [
+      "ai.character.app",
+      "app.phound.app",
+      "com.camsea.videochat",
+      "com.dating.for.all",
+      "com.talkin.learn",
+      "com.voicechat.live.group"
+    ],
+    "rideshare": [
+      "com.AppRocks.now.prayer",
+      "com.KuraimiBank",
+      "com.RedLineGames.Game49",
+      "com.alemi.quranwordstreasure",
+      "com.beelabs.qrf.kg2",
+      "com.greentech.quran",
+      "com.madarsoft.quran",
+      "com.miniclip.carrom",
+      "com.pakdata.QuranMajeed",
+      "com.sinyee.babybus.icecream"
+    ],
+    "streaming": [
+      "com.apple.atve.androidtv.appletv",
+      "com.crunchyroll.crunchyroid",
+      "com.future.moviesByFawesomeAndroidTV",
+      "com.google.android.apps.youtube.kids",
+      "com.google.android.videos",
+      "com.imdb.mobile",
+      "com.netflix.ninja",
+      "com.netshort.abroad",
+      "com.sonyliv",
+      "net.comeandsee.thechosen"
+    ]
+  },
+  "entries": [
+    {
+      "package": "com.ausmallfinancebank.amb",
+      "label": "AU 0101: Mobile Banking App",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ausmallfinancebank.amb&gl=SA&hl=en"
+    },
+    {
+      "package": "com.bankofbaroda.mconnect",
+      "label": "bob World:Banking & Experience",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bankofbaroda.mconnect&gl=SA&hl=en"
+    },
+    {
+      "package": "com.bca",
+      "label": "BCA mobile",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bca&gl=SA&hl=en"
+    },
+    {
+      "package": "com.blockabc.cctip",
+      "label": "Cwallet - Secure Crypto Wallet",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.blockabc.cctip&gl=SA&hl=en"
+    },
+    {
+      "package": "com.bracbank.astha",
+      "label": "BRAC Bank Astha",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bracbank.astha&gl=SA&hl=en"
+    },
+    {
+      "package": "com.csam.icici.bank.imobile",
+      "label": "iMobile: Loan, Cards & Banking",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.csam.icici.bank.imobile&gl=SA&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=SA&hl=en"
+    },
+    {
+      "package": "com.ledger.live",
+      "label": "Ledger Wallet™ Crypto Wallet",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ledger.live&gl=SA&hl=en"
+    },
+    {
+      "package": "com.luckyskeletonstudios.idlebanktycoon",
+      "label": "Idle Bank Tycoon: Money Empire",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.luckyskeletonstudios.idlebanktycoon&gl=SA&hl=en"
+    },
+    {
+      "package": "com.mangopayment.mangoapp",
+      "label": "Billetera Mango",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mangopayment.mangoapp&gl=SA&hl=en"
+    },
+    {
+      "package": "com.mobikwik_new",
+      "label": "MobiKwik: Loans, UPI & Wallet",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mobikwik_new&gl=SA&hl=en"
+    },
+    {
+      "package": "com.naviapp",
+      "label": "Navi: UPI, Payments, Insurance",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.naviapp&gl=SA&hl=en"
+    },
+    {
+      "package": "com.ofss.fcdb.mobile.android.phone.BAE.launcher",
+      "label": "Bank al Etihad - بنك الاتحاد",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ofss.fcdb.mobile.android.phone.BAE.launcher&gl=SA&hl=en"
+    },
+    {
+      "package": "com.rblbank.mobank",
+      "label": "RBL MyBank",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.rblbank.mobank&gl=SA&hl=en"
+    },
+    {
+      "package": "com.ruya.bank",
+      "label": "ruya bank",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ruya.bank&gl=SA&hl=en"
+    },
+    {
+      "package": "com.techlogix.mobilinkcustomer",
+      "label": "JazzCash - Your Mobile Account",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.techlogix.mobilinkcustomer&gl=SA&hl=en"
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "label": "Trust: Crypto & Bitcoin Wallet",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp&gl=SA&hl=en"
+    },
+    {
+      "package": "id.dana",
+      "label": "DANA Indonesia Digital Wallet",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=id.dana&gl=SA&hl=en"
+    },
+    {
+      "package": "in.org.npci.upiapp",
+      "label": "BHIM Bharat's Own Payments App",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=in.org.npci.upiapp&gl=SA&hl=en"
+    },
+    {
+      "package": "io.metamask",
+      "label": "MetaMask: Trade Crypto",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-29",
+      "evidence": "https://play.google.com/store/apps/details?id=io.metamask&gl=SA&hl=en"
+    },
+    {
+      "package": "mm.com.wavemoney.wavepay",
+      "label": "WavePay APP by Wave Money",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=mm.com.wavemoney.wavepay&gl=SA&hl=en"
+    },
+    {
+      "package": "net.one97.paytm",
+      "label": "Paytm: Secure UPI Payments",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=net.one97.paytm&gl=SA&hl=en"
+    },
+    {
+      "package": "com.lenovo.anyshare.gps",
+      "label": "SHAREit: Transfer, Share Files",
+      "category": "government",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.lenovo.anyshare.gps&gl=SA&hl=en"
+    },
+    {
+      "package": "com.miniclip.agar.io",
+      "label": "Agar.io",
+      "category": "government",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.miniclip.agar.io&gl=SA&hl=en"
+    },
+    {
+      "package": "ai.character.app",
+      "label": "Character AI: Chat, Talk, Text",
+      "category": "messaging",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=ai.character.app&gl=SA&hl=en"
+    },
+    {
+      "package": "app.phound.app",
+      "label": "Phound: Calls, Chat & Meetings",
+      "category": "messaging",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=app.phound.app&gl=SA&hl=en"
+    },
+    {
+      "package": "com.camsea.videochat",
+      "label": "Camsea - Video Chat",
+      "category": "messaging",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.camsea.videochat&gl=SA&hl=en"
+    },
+    {
+      "package": "com.dating.for.all",
+      "label": "FRND: Talk to Friends Online",
+      "category": "messaging",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.dating.for.all&gl=SA&hl=en"
+    },
+    {
+      "package": "com.talkin.learn",
+      "label": "Talkin: Global Friends & Chat",
+      "category": "messaging",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.talkin.learn&gl=SA&hl=en"
+    },
+    {
+      "package": "com.voicechat.live.group",
+      "label": "YoHo: Group voice chat room",
+      "category": "messaging",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.voicechat.live.group&gl=SA&hl=en"
+    },
+    {
+      "package": "com.alemi.quranwordstreasure",
+      "label": "QuranBee - كنز القرآن الكريم",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-15",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alemi.quranwordstreasure&gl=SA&hl=en"
+    },
+    {
+      "package": "com.AppRocks.now.prayer",
+      "label": "براير ناو : مواقيت الصلاة الان",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-28",
+      "evidence": "https://play.google.com/store/apps/details?id=com.AppRocks.now.prayer&gl=SA&hl=en"
+    },
+    {
+      "package": "com.beelabs.qrf.kg2",
+      "label": "Karim and Jana - Our World",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-06",
+      "evidence": "https://play.google.com/store/apps/details?id=com.beelabs.qrf.kg2&gl=SA&hl=en"
+    },
+    {
+      "package": "com.greentech.quran",
+      "label": "Al Quran (Tafsir & by Word)",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.greentech.quran&gl=SA&hl=en"
+    },
+    {
+      "package": "com.KuraimiBank",
+      "label": "Kuraimi Jawal Application",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.KuraimiBank&gl=SA&hl=en"
+    },
+    {
+      "package": "com.madarsoft.quran",
+      "label": "مصحف المدينة : القران الكريم",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.madarsoft.quran&gl=SA&hl=en"
+    },
+    {
+      "package": "com.miniclip.carrom",
+      "label": "Carrom Pool: Disc Game",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.miniclip.carrom&gl=SA&hl=en"
+    },
+    {
+      "package": "com.pakdata.QuranMajeed",
+      "label": "Quran Majeed – القران الكريم",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.pakdata.QuranMajeed&gl=SA&hl=en"
+    },
+    {
+      "package": "com.RedLineGames.Game49",
+      "label": "Ice Cream Inc. ASMR, DIY Games",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.RedLineGames.Game49&gl=SA&hl=en"
+    },
+    {
+      "package": "com.sinyee.babybus.icecream",
+      "label": "Little Panda's Ice Cream Game",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.icecream&gl=SA&hl=en"
+    },
+    {
+      "package": "com.apple.atve.androidtv.appletv",
+      "label": "Apple TV: Shows, Movies & More",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.apple.atve.androidtv.appletv&gl=SA&hl=en"
+    },
+    {
+      "package": "com.crunchyroll.crunchyroid",
+      "label": "Crunchyroll: Anime Streaming",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid&gl=SA&hl=en"
+    },
+    {
+      "package": "com.future.moviesByFawesomeAndroidTV",
+      "label": "Fawesome: Free Movies and TV",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.future.moviesByFawesomeAndroidTV&gl=SA&hl=en"
+    },
+    {
+      "package": "com.google.android.apps.youtube.kids",
+      "label": "YouTube Kids",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.kids&gl=SA&hl=en"
+    },
+    {
+      "package": "com.google.android.videos",
+      "label": "Google TV",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.videos&gl=SA&hl=en"
+    },
+    {
+      "package": "com.imdb.mobile",
+      "label": "IMDb: Movies & TV Shows",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.imdb.mobile&gl=SA&hl=en"
+    },
+    {
+      "package": "com.netflix.ninja",
+      "label": "Netflix",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netflix.ninja&gl=SA&hl=en"
+    },
+    {
+      "package": "com.netshort.abroad",
+      "label": "NetShort - Popular Dramas & TV",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netshort.abroad&gl=SA&hl=en"
+    },
+    {
+      "package": "com.sonyliv",
+      "label": "Sony LIV: Sports & Entmt",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.sonyliv&gl=SA&hl=en"
+    },
+    {
+      "package": "net.comeandsee.thechosen",
+      "label": "The Chosen",
+      "category": "streaming",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=net.comeandsee.thechosen&gl=SA&hl=en"
+    }
+  ]
+}

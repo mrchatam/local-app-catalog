@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "artifact_count": 19,
+  "total_bytes": 849433,
+  "checksums": "SHA256SUMS",
+  "artifacts": [
+    {
+      "name": "catalog-all.json",
+      "bytes": 429164,
+      "sha256": "6566d43723fea799cbe144f6b4efde51631cd969427d456fa8e1fc6f056885b9"
+    },
+    {
+      "name": "catalog-bd.json",
+      "bytes": 19858,
+      "sha256": "5c23167afc3c201c6d3fa9c2a69816030335ebb2b3471077d2be354094d7bd51"
+    },
+    {
+      "name": "catalog-br.json",
+      "bytes": 39177,
+      "sha256": "461b453aecaf8b5a378df2e3fb45d45c3184591c80306296f7769379091da732"
+    },
+    {
+      "name": "catalog-eg.json",
+      "bytes": 31990,
+      "sha256": "1cd3ab900cad2d221675a2207012a3adb4d11dc55ccb5c11c6175aca928c51cd"
+    },
+    {
+      "name": "catalog-id.json",
+      "bytes": 18509,
+      "sha256": "da113fcae0a53996dcbf9bd2b081f44efb2b3a5ee64be822c8be73374bf7bea1"
+    },
+    {
+      "name": "catalog-in.json",
+      "bytes": 34757,
+      "sha256": "40f5a65f009ff12952df0f88c87749ccaf1510cf7ee5dbd54e70095a4496832c"
+    },
+    {
+      "name": "catalog-ir.json",
+      "bytes": 36864,
+      "sha256": "2eccd46c04b64412ee48fbd8391d7de2e422cbdbf3b38a87a4280e06dda8aedf"
+    },
+    {
+      "name": "catalog-jp.json",
+      "bytes": 23092,
+      "sha256": "9bd86d6ff642b010d4a9ccf1f2290f85ae8eb9c2beba07d78dd4b0fc2b110ed0"
+    },
+    {
+      "name": "catalog-kr.json",
+      "bytes": 14550,
+      "sha256": "46d25bb43e1a27d1e4caee408af4fb76ce33b58101ee5faeb88c54018ec7659f"
+    },
+    {
+      "name": "catalog-mx.json",
+      "bytes": 26961,
+      "sha256": "120d33f7c8d1c977b5b00fa27c9c145159bc127a4d8cee84ae12ea770844507e"
+    },
+    {
+      "name": "catalog-ng.json",
+      "bytes": 23117,
+      "sha256": "93226d403cb12cfa8c1a76c0011ad23da21bea34876ff13102d02028c930d67b"
+    },
+    {
+      "name": "catalog-ph.json",
+      "bytes": 17385,
+      "sha256": "7a076bd0139d30baf8f141534da37c6c8164057afb3c77ee3f1f21bd8ed49e92"
+    },
+    {
+      "name": "catalog-pk.json",
+      "bytes": 11134,
+      "sha256": "7e257c37524631c1a7c86f484f2bba82777f65ac94f72e09a9856c91dcccfdd8"
+    },
+    {
+      "name": "catalog-ru.json",
+      "bytes": 12845,
+      "sha256": "b9f7c1ce8cd521ff39087e3478878e98290d3f2b3b155cf64968214654cdab88"
+    },
+    {
+      "name": "catalog-sa.json",
+      "bytes": 20812,
+      "sha256": "011f0208cc0cb7b34605362b9c8f44677ded69dd523dc4a1e8af8e71d27c3cdd"
+    },
+    {
+      "name": "catalog-tr.json",
+      "bytes": 27664,
+      "sha256": "950fe07077e0fc5d95ea7dc9b32c4e829282df25a480e50254bc31b97c965502"
+    },
+    {
+      "name": "catalog-ua.json",
+      "bytes": 25646,
+      "sha256": "cd7827167c9b37954787efb287b7405e31b8a2e4ead81493e3e89245523aba11"
+    },
+    {
+      "name": "catalog-vn.json",
+      "bytes": 20542,
+      "sha256": "81d5fe9e204b0535b5ad4eb301b0bf61239a2dfd4320b2a4b28089c0e7023d65"
+    },
+    {
+      "name": "catalog-za.json",
+      "bytes": 15366,
+      "sha256": "55af04bf150488c66f4ae297bf5a3692c9f3f5d07c76925c3748663d9cc1e49a"
+    }
+  ],
+  "generated_at": "2026-12-26T09:06:19Z"
+}

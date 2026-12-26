@@ -1,0 +1,560 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "ID",
+  "categories": [
+    "banking",
+    "government",
+    "messaging",
+    "rideshare",
+    "shopping",
+    "streaming",
+    "wallet"
+  ],
+  "counts": {
+    "entries": 45,
+    "active_entries": 45,
+    "legacy_entries": 0,
+    "categories": 7,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "com.bca",
+      "com.bca.mybca.omni.android",
+      "com.bnc.finance",
+      "com.csam.icici.bank.imobile",
+      "com.jago.digitalBanking",
+      "com.krom.android",
+      "id.co.bri.brimo",
+      "id.co.btn.mobilebanking.android"
+    ],
+    "government": [
+      "com.bpjstku",
+      "com.getsomeheadspace.android",
+      "com.huckleberry_labs.app",
+      "com.medisafe.android.client",
+      "com.traveloka.android",
+      "eu.smartpatient.mytherapy",
+      "id.co.bankbkemobile.digitalbank"
+    ],
+    "messaging": [
+      "com.gagasoft.ranchat",
+      "com.talkin.learn",
+      "omegle.tv"
+    ],
+    "rideshare": [
+      "codexplore.ojol",
+      "com.bm.sc.jogjakita",
+      "com.grabtaxi.passenger",
+      "com.maleo.ojollife",
+      "com.myWhuushaja.Whuushaja",
+      "com.ojekuser.app"
+    ],
+    "shopping": [
+      "com.alfamart.alfagift",
+      "com.alibaba.intl.android.apps.poseidon",
+      "com.astro.shop",
+      "com.banggood.client",
+      "com.ebay.mobile",
+      "com.ubuy",
+      "com.zalora.android",
+      "com.zzkko",
+      "id.toco"
+    ],
+    "streaming": [
+      "com.apple.atve.androidtv.appletv",
+      "com.crunchyroll.crunchyroid",
+      "com.freereels.app",
+      "com.google.android.videos",
+      "com.netflix.ninja",
+      "com.storymatrix.drama",
+      "com.tencent.qqlivei18n",
+      "com.vuclip.viu"
+    ],
+    "wallet": [
+      "com.gojek.gopay",
+      "com.gojek.gopaymerchant",
+      "com.naviapp",
+      "id.dana"
+    ]
+  },
+  "entries": [
+    {
+      "package": "com.bca",
+      "label": "BCA mobile",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bca&gl=ID&hl=en"
+    },
+    {
+      "package": "com.bca.mybca.omni.android",
+      "label": "myBCA",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&gl=ID&hl=en"
+    },
+    {
+      "package": "com.bnc.finance",
+      "label": "BNC Digital",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bnc.finance&gl=ID&hl=en"
+    },
+    {
+      "package": "com.csam.icici.bank.imobile",
+      "label": "iMobile: Loan, Cards & Banking",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-10",
+      "evidence": "https://play.google.com/store/apps/details?id=com.csam.icici.bank.imobile&gl=ID&hl=en"
+    },
+    {
+      "package": "com.jago.digitalBanking",
+      "label": "Bank Jago/Jago Syariah",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.jago.digitalBanking&gl=ID&hl=en"
+    },
+    {
+      "package": "com.krom.android",
+      "label": "Krom - Bank Digital",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.krom.android&gl=ID&hl=en"
+    },
+    {
+      "package": "id.co.bri.brimo",
+      "label": "BRImo",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&gl=ID&hl=en"
+    },
+    {
+      "package": "id.co.btn.mobilebanking.android",
+      "label": "bale by BTN",
+      "category": "banking",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-24",
+      "evidence": "https://play.google.com/store/apps/details?id=id.co.btn.mobilebanking.android&gl=ID&hl=en"
+    },
+    {
+      "package": "com.bpjstku",
+      "label": "JMO (Jamsostek Mobile)",
+      "category": "government",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bpjstku&gl=ID&hl=en"
+    },
+    {
+      "package": "com.getsomeheadspace.android",
+      "label": "Headspace: Sleep & Meditation",
+      "category": "government",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.getsomeheadspace.android&gl=ID&hl=en"
+    },
+    {
+      "package": "com.huckleberry_labs.app",
+      "label": "Huckleberry: Baby Tracker",
+      "category": "government",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.huckleberry_labs.app&gl=ID&hl=en"
+    },
+    {
+      "package": "com.medisafe.android.client",
+      "label": "Medisafe Pill & Med Reminder",
+      "category": "government",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.medisafe.android.client&gl=ID&hl=en"
+    },
+    {
+      "package": "com.traveloka.android",
+      "label": "Traveloka: Book Hotel & Flight",
+      "category": "government",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.traveloka.android&gl=ID&hl=en"
+    },
+    {
+      "package": "eu.smartpatient.mytherapy",
+      "label": "Meds & Pill Reminder MyTherapy",
+      "category": "government",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=eu.smartpatient.mytherapy&gl=ID&hl=en"
+    },
+    {
+      "package": "id.co.bankbkemobile.digitalbank",
+      "label": "SeaBank",
+      "category": "government",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&gl=ID&hl=en"
+    },
+    {
+      "package": "com.gagasoft.ranchat",
+      "label": "Random Chat - Stranger Chat",
+      "category": "messaging",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gagasoft.ranchat&gl=ID&hl=en"
+    },
+    {
+      "package": "com.talkin.learn",
+      "label": "Talkin: Global Friends & Chat",
+      "category": "messaging",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.talkin.learn&gl=ID&hl=en"
+    },
+    {
+      "package": "omegle.tv",
+      "label": "OmeTV – Video Chat Alternative",
+      "category": "messaging",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-03",
+      "evidence": "https://play.google.com/store/apps/details?id=omegle.tv&gl=ID&hl=en"
+    },
+    {
+      "package": "codexplore.ojol",
+      "label": "Ojol The Game",
+      "category": "rideshare",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=codexplore.ojol&gl=ID&hl=en"
+    },
+    {
+      "package": "com.bm.sc.jogjakita",
+      "label": "JogjaKita - Ojek Online Jogja",
+      "category": "rideshare",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bm.sc.jogjakita&gl=ID&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=ID&hl=en"
+    },
+    {
+      "package": "com.maleo.ojollife",
+      "label": "Ojol Life: Food Delivery Game",
+      "category": "rideshare",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.maleo.ojollife&gl=ID&hl=en"
+    },
+    {
+      "package": "com.myWhuushaja.Whuushaja",
+      "label": "Whuush Ojol & Delivery",
+      "category": "rideshare",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.myWhuushaja.Whuushaja&gl=ID&hl=en"
+    },
+    {
+      "package": "com.ojekuser.app",
+      "label": "OJEK – Ojek Online Nusantara",
+      "category": "rideshare",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ojekuser.app&gl=ID&hl=en"
+    },
+    {
+      "package": "com.alfamart.alfagift",
+      "label": "Alfagift",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alfamart.alfagift&gl=ID&hl=en"
+    },
+    {
+      "package": "com.alibaba.intl.android.apps.poseidon",
+      "label": "Alibaba.com - B2B marketplace",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&gl=ID&hl=en"
+    },
+    {
+      "package": "com.astro.shop",
+      "label": "ASTRO - Groceries in Minutes",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-26",
+      "evidence": "https://play.google.com/store/apps/details?id=com.astro.shop&gl=ID&hl=en"
+    },
+    {
+      "package": "com.banggood.client",
+      "label": "Banggood - Online Shopping",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.banggood.client&gl=ID&hl=en"
+    },
+    {
+      "package": "com.ebay.mobile",
+      "label": "eBay online shopping & selling",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ebay.mobile&gl=ID&hl=en"
+    },
+    {
+      "package": "com.ubuy",
+      "label": "Ubuy: International Shopping",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ubuy&gl=ID&hl=en"
+    },
+    {
+      "package": "com.zalora.android",
+      "label": "ZALORA-Online Fashion Shopping",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zalora.android&gl=ID&hl=en"
+    },
+    {
+      "package": "com.zzkko",
+      "label": "SHEIN-Shopping Online",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=ID&hl=en"
+    },
+    {
+      "package": "id.toco",
+      "label": "Toco",
+      "category": "shopping",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=id.toco&gl=ID&hl=en"
+    },
+    {
+      "package": "com.apple.atve.androidtv.appletv",
+      "label": "Apple TV: Shows, Movies & More",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.apple.atve.androidtv.appletv&gl=ID&hl=en"
+    },
+    {
+      "package": "com.crunchyroll.crunchyroid",
+      "label": "Crunchyroll: Anime Streaming",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid&gl=ID&hl=en"
+    },
+    {
+      "package": "com.freereels.app",
+      "label": "FreeReels - Dramas & Reels",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.freereels.app&gl=ID&hl=en"
+    },
+    {
+      "package": "com.google.android.videos",
+      "label": "Google TV",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.videos&gl=ID&hl=en"
+    },
+    {
+      "package": "com.netflix.ninja",
+      "label": "Netflix",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netflix.ninja&gl=ID&hl=en"
+    },
+    {
+      "package": "com.storymatrix.drama",
+      "label": "DramaBox - Stream Drama Shorts",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&gl=ID&hl=en"
+    },
+    {
+      "package": "com.tencent.qqlivei18n",
+      "label": "WeTV: Asian & Local Drama",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tencent.qqlivei18n&gl=ID&hl=en"
+    },
+    {
+      "package": "com.vuclip.viu",
+      "label": "Viu: Dramas, TV Shows & Movies",
+      "category": "streaming",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.vuclip.viu&gl=ID&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=ID&hl=en"
+    },
+    {
+      "package": "com.gojek.gopaymerchant",
+      "label": "GoPay Merchant: QRIS",
+      "category": "wallet",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopaymerchant&gl=ID&hl=en"
+    },
+    {
+      "package": "com.naviapp",
+      "label": "Navi: UPI, Payments, Insurance",
+      "category": "wallet",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.naviapp&gl=ID&hl=en"
+    },
+    {
+      "package": "id.dana",
+      "label": "DANA",
+      "category": "wallet",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=id.dana&gl=ID&hl=en"
+    }
+  ]
+}

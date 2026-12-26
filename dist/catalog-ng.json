@@ -1,0 +1,692 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "NG",
+  "categories": [
+    "banking",
+    "government",
+    "messaging",
+    "rideshare",
+    "shopping",
+    "streaming",
+    "wallet"
+  ],
+  "counts": {
+    "entries": 57,
+    "active_entries": 57,
+    "legacy_entries": 0,
+    "categories": 7,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "com.acemoneytransfer.android",
+      "com.africhange.Africhange",
+      "com.binance.dev",
+      "com.buildbrothers.ussdbanking",
+      "com.custombankapp.app",
+      "com.deadsimpleapps.ngn",
+      "com.mychime.waveremit.app",
+      "com.newandromo.dev280615.app1962888",
+      "com.opera.mini.native",
+      "com.orbipayx.app",
+      "com.remitchoiceltd",
+      "com.tekzat.bankcodes",
+      "com.tenn.app",
+      "com.xe.currency"
+    ],
+    "government": [
+      "com.appxy.tinyscanner",
+      "com.ludonairapro",
+      "com.surfshark.vpnclient.android",
+      "com.wallet.crypto.trustapp",
+      "com.wsandroid.suite",
+      "com.x8bit.bitwarden",
+      "mega.privacy.android.app"
+    ],
+    "messaging": [
+      "com.convextech.chatdip",
+      "com.jivosite.mobile",
+      "com.lovislandsocial.android",
+      "com.newchat.chattygo",
+      "com.unearby.sayhi",
+      "com.ychatt.mobile",
+      "mingle.android.mingle2"
+    ],
+    "rideshare": [
+      "com.grabtaxi.passenger",
+      "com.klook",
+      "com.rapido.passenger",
+      "hk.easyvan.app.client"
+    ],
+    "shopping": [
+      "com.alibaba.intl.android.apps.poseidon",
+      "com.ebay.mobile",
+      "com.flipkart.android",
+      "com.inditex.zara",
+      "com.transsion.oraimostore",
+      "com.zzkko"
+    ],
+    "streaming": [
+      "com.alllatestnews.nigeria.news",
+      "com.wano.app",
+      "net.comeandsee.thechosen"
+    ],
+    "wallet": [
+      "com.gojek.gopay",
+      "com.io.owallet",
+      "com.ledger.live",
+      "com.monicang",
+      "com.mypaga.customer",
+      "com.nipek.cdcare",
+      "com.oppi.wallet",
+      "com.paybis",
+      "com.premier.customer",
+      "com.qsoft.aidapay",
+      "com.redotpay",
+      "com.transsnet.palmpay",
+      "exodusmovement.exodus",
+      "io.iotex.iopay.gp",
+      "io.safepal.wallet",
+      "team.opay.pay"
+    ]
+  },
+  "entries": [
+    {
+      "package": "com.acemoneytransfer.android",
+      "label": "ACE Money Transfer Send Money",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.acemoneytransfer.android&gl=NG&hl=en"
+    },
+    {
+      "package": "com.africhange.Africhange",
+      "label": "AfriChange: Send money abroad.",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.africhange.Africhange&gl=NG&hl=en"
+    },
+    {
+      "package": "com.binance.dev",
+      "label": "Binance: Buy Bitcoin & Crypto",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.binance.dev&gl=NG&hl=en"
+    },
+    {
+      "package": "com.buildbrothers.ussdbanking",
+      "label": "USSD Banking Nigeria",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.buildbrothers.ussdbanking&gl=NG&hl=en"
+    },
+    {
+      "package": "com.custombankapp.app",
+      "label": "CustomBank: Banking Simulator",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.custombankapp.app&gl=NG&hl=en"
+    },
+    {
+      "package": "com.deadsimpleapps.ngn",
+      "label": "Fast Nigerian NGN converter",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.deadsimpleapps.ngn&gl=NG&hl=en"
+    },
+    {
+      "package": "com.mychime.waveremit.app",
+      "label": "Sendwave Wallet",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mychime.waveremit.app&gl=NG&hl=en"
+    },
+    {
+      "package": "com.newandromo.dev280615.app1962888",
+      "label": "Airtime2Cash Nigeria",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.newandromo.dev280615.app1962888&gl=NG&hl=en"
+    },
+    {
+      "package": "com.opera.mini.native",
+      "label": "Opera Mini: Fast Web Browser",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.opera.mini.native&gl=NG&hl=en"
+    },
+    {
+      "package": "com.orbipayx.app",
+      "label": "OrbipayX: Send Money Nigeria",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.orbipayx.app&gl=NG&hl=en"
+    },
+    {
+      "package": "com.remitchoiceltd",
+      "label": "Remit Choice: Money Transfer",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.remitchoiceltd&gl=NG&hl=en"
+    },
+    {
+      "package": "com.tekzat.bankcodes",
+      "label": "Nigeria Bank Codes",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tekzat.bankcodes&gl=NG&hl=en"
+    },
+    {
+      "package": "com.tenn.app",
+      "label": "TENN - Mobile Banking",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tenn.app&gl=NG&hl=en"
+    },
+    {
+      "package": "com.xe.currency",
+      "label": "Xe Money Transfer & Currency",
+      "category": "banking",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.xe.currency&gl=NG&hl=en"
+    },
+    {
+      "package": "com.appxy.tinyscanner",
+      "label": "Tiny Scanner - PDF Scanner App",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.appxy.tinyscanner&gl=NG&hl=en"
+    },
+    {
+      "package": "com.ludonairapro",
+      "label": "Ludo Naira",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ludonairapro&gl=NG&hl=en"
+    },
+    {
+      "package": "com.surfshark.vpnclient.android",
+      "label": "Surfshark: Secure VPN service",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.surfshark.vpnclient.android&gl=NG&hl=en"
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "label": "Trust: Crypto & Bitcoin Wallet",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp&gl=NG&hl=en"
+    },
+    {
+      "package": "com.wsandroid.suite",
+      "label": "McAfee: Stay Secure & Private",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wsandroid.suite&gl=NG&hl=en"
+    },
+    {
+      "package": "com.x8bit.bitwarden",
+      "label": "Bitwarden Password Manager",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-10",
+      "evidence": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden&gl=NG&hl=en"
+    },
+    {
+      "package": "mega.privacy.android.app",
+      "label": "MEGA",
+      "category": "government",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=mega.privacy.android.app&gl=NG&hl=en"
+    },
+    {
+      "package": "com.convextech.chatdip",
+      "label": "ChatDip Messenger",
+      "category": "messaging",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.convextech.chatdip&gl=NG&hl=en"
+    },
+    {
+      "package": "com.jivosite.mobile",
+      "label": "JivoChat",
+      "category": "messaging",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.jivosite.mobile&gl=NG&hl=en"
+    },
+    {
+      "package": "com.lovislandsocial.android",
+      "label": "Lovisland: Nigeria Dating",
+      "category": "messaging",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.lovislandsocial.android&gl=NG&hl=en"
+    },
+    {
+      "package": "com.newchat.chattygo",
+      "label": "Chattygo-Live Video Call& Chat",
+      "category": "messaging",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-15",
+      "evidence": "https://play.google.com/store/apps/details?id=com.newchat.chattygo&gl=NG&hl=en"
+    },
+    {
+      "package": "com.unearby.sayhi",
+      "label": "SayHi Chat Meet Dating People",
+      "category": "messaging",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.unearby.sayhi&gl=NG&hl=en"
+    },
+    {
+      "package": "com.ychatt.mobile",
+      "label": "YChat: Chat, Video & Hangout",
+      "category": "messaging",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ychatt.mobile&gl=NG&hl=en"
+    },
+    {
+      "package": "mingle.android.mingle2",
+      "label": "Mingle2: Dating, Chat & Meet",
+      "category": "messaging",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=mingle.android.mingle2&gl=NG&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=NG&hl=en"
+    },
+    {
+      "package": "com.klook",
+      "label": "Klook: Travel & Activities",
+      "category": "rideshare",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.klook&gl=NG&hl=en"
+    },
+    {
+      "package": "com.rapido.passenger",
+      "label": "Rapido: Bike-Taxi, Auto & Cabs",
+      "category": "rideshare",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.rapido.passenger&gl=NG&hl=en"
+    },
+    {
+      "package": "hk.easyvan.app.client",
+      "label": "Lalamove - Fast & Affordable",
+      "category": "rideshare",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=hk.easyvan.app.client&gl=NG&hl=en"
+    },
+    {
+      "package": "com.alibaba.intl.android.apps.poseidon",
+      "label": "Alibaba.com - B2B marketplace",
+      "category": "shopping",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&gl=NG&hl=en"
+    },
+    {
+      "package": "com.ebay.mobile",
+      "label": "eBay online shopping & selling",
+      "category": "shopping",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ebay.mobile&gl=NG&hl=en"
+    },
+    {
+      "package": "com.flipkart.android",
+      "label": "Flipkart Online Shopping App",
+      "category": "shopping",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.flipkart.android&gl=NG&hl=en"
+    },
+    {
+      "package": "com.inditex.zara",
+      "label": "Zara",
+      "category": "shopping",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inditex.zara&gl=NG&hl=en"
+    },
+    {
+      "package": "com.transsion.oraimostore",
+      "label": "oraimo store",
+      "category": "shopping",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.transsion.oraimostore&gl=NG&hl=en"
+    },
+    {
+      "package": "com.zzkko",
+      "label": "SHEIN-Shopping Online",
+      "category": "shopping",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=NG&hl=en"
+    },
+    {
+      "package": "com.alllatestnews.nigeria.news",
+      "label": "Nigeria News",
+      "category": "streaming",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alllatestnews.nigeria.news&gl=NG&hl=en"
+    },
+    {
+      "package": "com.wano.app",
+      "label": "Wano: African Videos & Culture",
+      "category": "streaming",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wano.app&gl=NG&hl=en"
+    },
+    {
+      "package": "net.comeandsee.thechosen",
+      "label": "The Chosen",
+      "category": "streaming",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=net.comeandsee.thechosen&gl=NG&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=NG&hl=en"
+    },
+    {
+      "package": "com.io.owallet",
+      "label": "OWallet",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.io.owallet&gl=NG&hl=en"
+    },
+    {
+      "package": "com.ledger.live",
+      "label": "Ledger Wallet™ Crypto Wallet",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ledger.live&gl=NG&hl=en"
+    },
+    {
+      "package": "com.monicang",
+      "label": "Monica: Crypto to Naira, Bills",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.monicang&gl=NG&hl=en"
+    },
+    {
+      "package": "com.mypaga.customer",
+      "label": "Paga",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mypaga.customer&gl=NG&hl=en"
+    },
+    {
+      "package": "com.nipek.cdcare",
+      "label": "CDcare",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.nipek.cdcare&gl=NG&hl=en"
+    },
+    {
+      "package": "com.oppi.wallet",
+      "label": "Oppi: Crypto Wallet & Card",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.oppi.wallet&gl=NG&hl=en"
+    },
+    {
+      "package": "com.paybis",
+      "label": "Crypto & Bitcoin Wallet Paybis",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.paybis&gl=NG&hl=en"
+    },
+    {
+      "package": "com.premier.customer",
+      "label": "Premier Wallet",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.premier.customer&gl=NG&hl=en"
+    },
+    {
+      "package": "com.qsoft.aidapay",
+      "label": "AidaPay ScanPay: Cheap Data",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.qsoft.aidapay&gl=NG&hl=en"
+    },
+    {
+      "package": "com.redotpay",
+      "label": "RedotPay: Crypto Card & Pay",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.redotpay&gl=NG&hl=en"
+    },
+    {
+      "package": "com.transsnet.palmpay",
+      "label": "PalmPay",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.transsnet.palmpay&gl=NG&hl=en"
+    },
+    {
+      "package": "exodusmovement.exodus",
+      "label": "Exodus: Crypto & Payments",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-06",
+      "evidence": "https://play.google.com/store/apps/details?id=exodusmovement.exodus&gl=NG&hl=en"
+    },
+    {
+      "package": "io.iotex.iopay.gp",
+      "label": "ioPay Wallet: Trade & Predict",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=io.iotex.iopay.gp&gl=NG&hl=en"
+    },
+    {
+      "package": "io.safepal.wallet",
+      "label": "SafePal: Crypto Wallet BTC NFT",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=io.safepal.wallet&gl=NG&hl=en"
+    },
+    {
+      "package": "team.opay.pay",
+      "label": "OPay",
+      "category": "wallet",
+      "country": "NG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=team.opay.pay&gl=NG&hl=en"
+    }
+  ]
+}

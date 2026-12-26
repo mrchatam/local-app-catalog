@@ -1,0 +1,439 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "KR",
+  "categories": [
+    "banking",
+    "government",
+    "messaging",
+    "rideshare",
+    "shopping",
+    "streaming",
+    "wallet"
+  ],
+  "counts": {
+    "entries": 34,
+    "active_entries": 34,
+    "legacy_entries": 0,
+    "categories": 7,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "co.kr.bankmall.appv3",
+      "com.kbstar.kbbank"
+    ],
+    "government": [
+      "com.NHNEnt.NDuelgo"
+    ],
+    "messaging": [
+      "com.SuperAwesome.HKFKakao",
+      "com.kakaogames.friendsKing",
+      "com.nhn.android.band",
+      "com.nhnpixelcube.friendspop"
+    ],
+    "rideshare": [
+      "app.hippotaxi.bg",
+      "com.cabonline.fixutaxi",
+      "com.eaglefleet.redtaxi",
+      "com.grabtaxi.passenger",
+      "com.inavimobility.taxi.driver",
+      "com.taxime.client",
+      "com.town.towncar",
+      "io.mobinity.locker"
+    ],
+    "shopping": [
+      "com.alibaba.intl.android.apps.poseidon",
+      "com.avrora.app",
+      "com.ebay.mobile",
+      "com.flipkart.android",
+      "com.inditex.zara",
+      "com.meesho.supply",
+      "com.myntra.android",
+      "com.towneers.www",
+      "com.ubuy",
+      "com.zzkko"
+    ],
+    "streaming": [
+      "com.freereels.app",
+      "com.netshort.abroad",
+      "com.newreading.goodreels",
+      "com.storymatrix.drama",
+      "com.storyreel.tv.android",
+      "tv.flareflow.drama",
+      "zettamedia.bflix"
+    ],
+    "wallet": [
+      "com.king.candycrushsaga",
+      "com.naver.labs.translator"
+    ]
+  },
+  "entries": [
+    {
+      "package": "co.kr.bankmall.appv3",
+      "label": "뱅크몰 - 227개 금융사 대출비교 필수앱",
+      "category": "banking",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=co.kr.bankmall.appv3&gl=KR&hl=en"
+    },
+    {
+      "package": "com.kbstar.kbbank",
+      "label": "KB Star Banking",
+      "category": "banking",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.kbstar.kbbank&gl=KR&hl=en"
+    },
+    {
+      "package": "com.NHNEnt.NDuelgo",
+      "label": "한게임 신맞고 : 대한민국 원조 고스톱",
+      "category": "government",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.NHNEnt.NDuelgo&gl=KR&hl=en"
+    },
+    {
+      "package": "com.kakaogames.friendsKing",
+      "label": "Friends Popcorn",
+      "category": "messaging",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.kakaogames.friendsKing&gl=KR&hl=en"
+    },
+    {
+      "package": "com.nhn.android.band",
+      "label": "BAND",
+      "category": "messaging",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.nhn.android.band&gl=KR&hl=en"
+    },
+    {
+      "package": "com.nhnpixelcube.friendspop",
+      "label": "프렌즈팝",
+      "category": "messaging",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.nhnpixelcube.friendspop&gl=KR&hl=en"
+    },
+    {
+      "package": "com.SuperAwesome.HKFKakao",
+      "label": "헬로키티 프렌즈 - 카카오톡 친구와 함께하는 퍼즐게임",
+      "category": "messaging",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-05",
+      "evidence": "https://play.google.com/store/apps/details?id=com.SuperAwesome.HKFKakao&gl=KR&hl=en"
+    },
+    {
+      "package": "app.hippotaxi.bg",
+      "label": "Hippo Taxi",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=app.hippotaxi.bg&gl=KR&hl=en"
+    },
+    {
+      "package": "com.cabonline.fixutaxi",
+      "label": "FixuTaxi",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.cabonline.fixutaxi&gl=KR&hl=en"
+    },
+    {
+      "package": "com.eaglefleet.redtaxi",
+      "label": "RedTaxi: Book Cab, Auto & Bike",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.eaglefleet.redtaxi&gl=KR&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=KR&hl=en"
+    },
+    {
+      "package": "com.inavimobility.taxi.driver",
+      "label": "아이나비M 택시호출앱 기사용",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inavimobility.taxi.driver&gl=KR&hl=en"
+    },
+    {
+      "package": "com.taxime.client",
+      "label": "TaxiMe",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.taxime.client&gl=KR&hl=en"
+    },
+    {
+      "package": "com.town.towncar",
+      "label": "타운카 - 이웃 간 카셰어링",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.town.towncar&gl=KR&hl=en"
+    },
+    {
+      "package": "io.mobinity.locker",
+      "label": "T locker 또타라커 - 지하철 물품보관전달함",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-14",
+      "evidence": "https://play.google.com/store/apps/details?id=io.mobinity.locker&gl=KR&hl=en"
+    },
+    {
+      "package": "com.alibaba.intl.android.apps.poseidon",
+      "label": "Alibaba.com - B2B marketplace",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&gl=KR&hl=en"
+    },
+    {
+      "package": "com.avrora.app",
+      "label": "Аврора New",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.avrora.app&gl=KR&hl=en"
+    },
+    {
+      "package": "com.ebay.mobile",
+      "label": "eBay online shopping & selling",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ebay.mobile&gl=KR&hl=en"
+    },
+    {
+      "package": "com.flipkart.android",
+      "label": "Flipkart Online Shopping App",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.flipkart.android&gl=KR&hl=en"
+    },
+    {
+      "package": "com.inditex.zara",
+      "label": "Zara",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inditex.zara&gl=KR&hl=en"
+    },
+    {
+      "package": "com.meesho.supply",
+      "label": "Meesho: Online Shopping App",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.meesho.supply&gl=KR&hl=en"
+    },
+    {
+      "package": "com.myntra.android",
+      "label": "Myntra - Fashion Shopping App",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.myntra.android&gl=KR&hl=en"
+    },
+    {
+      "package": "com.towneers.www",
+      "label": "당근",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.towneers.www&gl=KR&hl=en"
+    },
+    {
+      "package": "com.ubuy",
+      "label": "Ubuy: International Shopping",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-06",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ubuy&gl=KR&hl=en"
+    },
+    {
+      "package": "com.zzkko",
+      "label": "SHEIN-Shopping Online",
+      "category": "shopping",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=KR&hl=en"
+    },
+    {
+      "package": "com.freereels.app",
+      "label": "FreeReels - Dramas & Reels",
+      "category": "streaming",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-22",
+      "evidence": "https://play.google.com/store/apps/details?id=com.freereels.app&gl=KR&hl=en"
+    },
+    {
+      "package": "com.netshort.abroad",
+      "label": "NetShort - Popular Dramas & TV",
+      "category": "streaming",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netshort.abroad&gl=KR&hl=en"
+    },
+    {
+      "package": "com.newreading.goodreels",
+      "label": "GoodShort - Short Dramas Hub",
+      "category": "streaming",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.newreading.goodreels&gl=KR&hl=en"
+    },
+    {
+      "package": "com.storymatrix.drama",
+      "label": "DramaBox - Stream Drama Shorts",
+      "category": "streaming",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&gl=KR&hl=en"
+    },
+    {
+      "package": "com.storyreel.tv.android",
+      "label": "StoryReel: Short Dramas & TV",
+      "category": "streaming",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.storyreel.tv.android&gl=KR&hl=en"
+    },
+    {
+      "package": "tv.flareflow.drama",
+      "label": "FlareFlow: 1-Minute Dramas!",
+      "category": "streaming",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-06",
+      "evidence": "https://play.google.com/store/apps/details?id=tv.flareflow.drama&gl=KR&hl=en"
+    },
+    {
+      "package": "zettamedia.bflix",
+      "label": "비플릭스(BFLIX) - 추억의 영화, 드라마 감상",
+      "category": "streaming",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=zettamedia.bflix&gl=KR&hl=en"
+    },
+    {
+      "package": "com.king.candycrushsaga",
+      "label": "Candy Crush Saga",
+      "category": "wallet",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&gl=KR&hl=en"
+    },
+    {
+      "package": "com.naver.labs.translator",
+      "label": "Naver Papago - AI Translator",
+      "category": "wallet",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.naver.labs.translator&gl=KR&hl=en"
+    }
+  ]
+}

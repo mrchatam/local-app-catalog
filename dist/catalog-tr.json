@@ -1,0 +1,824 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "TR",
+  "categories": [
+    "banking",
+    "government",
+    "messaging",
+    "rideshare",
+    "shopping",
+    "streaming",
+    "wallet"
+  ],
+  "counts": {
+    "entries": 69,
+    "active_entries": 69,
+    "legacy_entries": 0,
+    "categories": 7,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "br.com.intermedium",
+      "capitec.acuity.mobile.prod",
+      "com.bKash.customerapp",
+      "com.bbva.bbvacontigo",
+      "com.denizbank.mobildeniz",
+      "com.garanti.cepsubesi",
+      "com.paymaya",
+      "com.pozitron.iscep",
+      "com.tmobtech.halkbank",
+      "com.ykb.avm",
+      "es.lacaixa.mobile.android.newwapicon",
+      "id.co.bankbkemobile.digitalbank",
+      "id.co.bri.brimo",
+      "ro.ing.mobile.banking.android.activity",
+      "team.opay.pay"
+    ],
+    "government": [
+      "com.yalla.okey101yalla",
+      "gov.gib.GibTvdMobil.temassizmobil",
+      "tr.gov.turkiye.belgedogrulama"
+    ],
+    "messaging": [
+      "io.keet.app",
+      "network.loki.messenger",
+      "org.thunderdog.challegram"
+    ],
+    "rideshare": [
+      "app.hippotaxi.bg",
+      "com.eaglefleet.redtaxi",
+      "com.gettaxi.android",
+      "com.grabtaxi.passenger",
+      "com.sic.taxibutton",
+      "com.taxime.client",
+      "com.uznewmax.mytaxi",
+      "kz.nidge.tez_taxi.tez_taxi"
+    ],
+    "shopping": [
+      "com.akakce.akakce",
+      "com.alibaba.intl.android.apps.poseidon",
+      "com.avrora.app",
+      "com.banggood.client",
+      "com.ebay.mobile",
+      "com.flipkart.android",
+      "com.getir",
+      "com.inditex.zara",
+      "com.inomera.sm",
+      "com.lenskart.app",
+      "com.markaz.app",
+      "com.meesho.supply",
+      "com.myntra.android",
+      "com.solidict.ebebek",
+      "com.zzkko",
+      "tr.com.englishhome"
+    ],
+    "streaming": [
+      "com.digiturk.tod.mobil",
+      "com.freereels.app",
+      "com.magicwagai.cube",
+      "com.netshort.abroad",
+      "com.reels.wowtv",
+      "com.storymatrix.drama",
+      "com.trt.tabii.android",
+      "com.youku.international.phone",
+      "limex.tv.izle.canli.android"
+    ],
+    "wallet": [
+      "com.blockabc.cctip",
+      "com.erkoft74.cuzdan",
+      "com.gojek.gopay",
+      "com.golemapps.cardwallet",
+      "com.mangopayment.mangoapp",
+      "com.marcotardanico.wallyfor",
+      "com.mobikwik_new",
+      "com.naviapp",
+      "com.oppi.wallet",
+      "com.techlogix.mobilinkcustomer",
+      "com.wallet.crypto.trustapp",
+      "id.dana",
+      "io.safepal.wallet",
+      "mm.com.wavemoney.wavepay",
+      "net.one97.paytm"
+    ]
+  },
+  "entries": [
+    {
+      "package": "br.com.intermedium",
+      "label": "Inter: Conta, Cartão e Pix",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=br.com.intermedium&gl=TR&hl=en"
+    },
+    {
+      "package": "capitec.acuity.mobile.prod",
+      "label": "Capitec Bank",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-08",
+      "evidence": "https://play.google.com/store/apps/details?id=capitec.acuity.mobile.prod&gl=TR&hl=en"
+    },
+    {
+      "package": "com.bbva.bbvacontigo",
+      "label": "BBVA Spain | Online Banking",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bbva.bbvacontigo&gl=TR&hl=en"
+    },
+    {
+      "package": "com.bKash.customerapp",
+      "label": "bKash",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bKash.customerapp&gl=TR&hl=en"
+    },
+    {
+      "package": "com.denizbank.mobildeniz",
+      "label": "MobilDeniz",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.denizbank.mobildeniz&gl=TR&hl=en"
+    },
+    {
+      "package": "com.garanti.cepsubesi",
+      "label": "Garanti BBVA Mobile",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.garanti.cepsubesi&gl=TR&hl=en"
+    },
+    {
+      "package": "com.paymaya",
+      "label": "Maya – savings, loans, cards​",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.paymaya&gl=TR&hl=en"
+    },
+    {
+      "package": "com.pozitron.iscep",
+      "label": "İşCep",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.pozitron.iscep&gl=TR&hl=en"
+    },
+    {
+      "package": "com.tmobtech.halkbank",
+      "label": "Halkbank Mobil",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tmobtech.halkbank&gl=TR&hl=en"
+    },
+    {
+      "package": "com.ykb.avm",
+      "label": "World Mobil",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ykb.avm&gl=TR&hl=en"
+    },
+    {
+      "package": "es.lacaixa.mobile.android.newwapicon",
+      "label": "CaixaBankNow・Mobile banking",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=es.lacaixa.mobile.android.newwapicon&gl=TR&hl=en"
+    },
+    {
+      "package": "id.co.bankbkemobile.digitalbank",
+      "label": "SeaBank",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&gl=TR&hl=en"
+    },
+    {
+      "package": "id.co.bri.brimo",
+      "label": "BRImo",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&gl=TR&hl=en"
+    },
+    {
+      "package": "ro.ing.mobile.banking.android.activity",
+      "label": "ING HomeBank",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-06",
+      "evidence": "https://play.google.com/store/apps/details?id=ro.ing.mobile.banking.android.activity&gl=TR&hl=en"
+    },
+    {
+      "package": "team.opay.pay",
+      "label": "OPay",
+      "category": "banking",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=team.opay.pay&gl=TR&hl=en"
+    },
+    {
+      "package": "com.yalla.okey101yalla",
+      "label": "101 Okey Yalla - Live & Voice",
+      "category": "government",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.yalla.okey101yalla&gl=TR&hl=en"
+    },
+    {
+      "package": "gov.gib.GibTvdMobil.temassizmobil",
+      "label": "GİB",
+      "category": "government",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-06",
+      "evidence": "https://play.google.com/store/apps/details?id=gov.gib.GibTvdMobil.temassizmobil&gl=TR&hl=en"
+    },
+    {
+      "package": "tr.gov.turkiye.belgedogrulama",
+      "label": "e-Devlet Belge Doğrulama",
+      "category": "government",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=tr.gov.turkiye.belgedogrulama&gl=TR&hl=en"
+    },
+    {
+      "package": "io.keet.app",
+      "label": "Keet - Private Encrypted Chat",
+      "category": "messaging",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=io.keet.app&gl=TR&hl=en"
+    },
+    {
+      "package": "network.loki.messenger",
+      "label": "Session - Private Messenger",
+      "category": "messaging",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=network.loki.messenger&gl=TR&hl=en"
+    },
+    {
+      "package": "org.thunderdog.challegram",
+      "label": "Telegram X",
+      "category": "messaging",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=org.thunderdog.challegram&gl=TR&hl=en"
+    },
+    {
+      "package": "app.hippotaxi.bg",
+      "label": "Hippo Taxi",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=app.hippotaxi.bg&gl=TR&hl=en"
+    },
+    {
+      "package": "com.eaglefleet.redtaxi",
+      "label": "RedTaxi: Book Cab, Auto & Bike",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.eaglefleet.redtaxi&gl=TR&hl=en"
+    },
+    {
+      "package": "com.gettaxi.android",
+      "label": "Gett- Corporate Ground Travel",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gettaxi.android&gl=TR&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=TR&hl=en"
+    },
+    {
+      "package": "com.sic.taxibutton",
+      "label": "Taxi.de",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.sic.taxibutton&gl=TR&hl=en"
+    },
+    {
+      "package": "com.taxime.client",
+      "label": "TaxiMe",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.taxime.client&gl=TR&hl=en"
+    },
+    {
+      "package": "com.uznewmax.mytaxi",
+      "label": "MyTaxi: taxi and delivery",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.uznewmax.mytaxi&gl=TR&hl=en"
+    },
+    {
+      "package": "kz.nidge.tez_taxi.tez_taxi",
+      "label": "Tez Taxi: заказывай своё такси",
+      "category": "rideshare",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-16",
+      "evidence": "https://play.google.com/store/apps/details?id=kz.nidge.tez_taxi.tez_taxi&gl=TR&hl=en"
+    },
+    {
+      "package": "com.akakce.akakce",
+      "label": "Akakçe - En Ucuz Fiyatı Bul",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.akakce.akakce&gl=TR&hl=en"
+    },
+    {
+      "package": "com.alibaba.intl.android.apps.poseidon",
+      "label": "Alibaba.com - B2B marketplace",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&gl=TR&hl=en"
+    },
+    {
+      "package": "com.avrora.app",
+      "label": "Аврора New",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.avrora.app&gl=TR&hl=en"
+    },
+    {
+      "package": "com.banggood.client",
+      "label": "Banggood - Online Shopping",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.banggood.client&gl=TR&hl=en"
+    },
+    {
+      "package": "com.ebay.mobile",
+      "label": "eBay online shopping & selling",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ebay.mobile&gl=TR&hl=en"
+    },
+    {
+      "package": "com.flipkart.android",
+      "label": "Flipkart Online Shopping App",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.flipkart.android&gl=TR&hl=en"
+    },
+    {
+      "package": "com.getir",
+      "label": "getir: groceries, food&beyond",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.getir&gl=TR&hl=en"
+    },
+    {
+      "package": "com.inditex.zara",
+      "label": "Zara",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inditex.zara&gl=TR&hl=en"
+    },
+    {
+      "package": "com.inomera.sm",
+      "label": "Migros",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inomera.sm&gl=TR&hl=en"
+    },
+    {
+      "package": "com.lenskart.app",
+      "label": "Lenskart : Eyeglasses & More",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-20",
+      "evidence": "https://play.google.com/store/apps/details?id=com.lenskart.app&gl=TR&hl=en"
+    },
+    {
+      "package": "com.markaz.app",
+      "label": "Markaz: Pakistan Shopping App",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.markaz.app&gl=TR&hl=en"
+    },
+    {
+      "package": "com.meesho.supply",
+      "label": "Meesho: Online Shopping App",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.meesho.supply&gl=TR&hl=en"
+    },
+    {
+      "package": "com.myntra.android",
+      "label": "Myntra - Fashion Shopping App",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.myntra.android&gl=TR&hl=en"
+    },
+    {
+      "package": "com.solidict.ebebek",
+      "label": "ebebek Anne & Bebek Alışveriş",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.solidict.ebebek&gl=TR&hl=en"
+    },
+    {
+      "package": "com.zzkko",
+      "label": "SHEIN-Shopping Online",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=TR&hl=en"
+    },
+    {
+      "package": "tr.com.englishhome",
+      "label": "English Home: Ev & Alışveriş",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-06",
+      "evidence": "https://play.google.com/store/apps/details?id=tr.com.englishhome&gl=TR&hl=en"
+    },
+    {
+      "package": "com.digiturk.tod.mobil",
+      "label": "TOD",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.digiturk.tod.mobil&gl=TR&hl=en"
+    },
+    {
+      "package": "com.freereels.app",
+      "label": "FreeReels - Dramas & Reels",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.freereels.app&gl=TR&hl=en"
+    },
+    {
+      "package": "com.magicwagai.cube",
+      "label": "CubeTV",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.magicwagai.cube&gl=TR&hl=en"
+    },
+    {
+      "package": "com.netshort.abroad",
+      "label": "NetShort - Popular Dramas & TV",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netshort.abroad&gl=TR&hl=en"
+    },
+    {
+      "package": "com.reels.wowtv",
+      "label": "WowTV",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.reels.wowtv&gl=TR&hl=en"
+    },
+    {
+      "package": "com.storymatrix.drama",
+      "label": "DramaBox - Stream Drama Shorts",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&gl=TR&hl=en"
+    },
+    {
+      "package": "com.trt.tabii.android",
+      "label": "tabii",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.trt.tabii.android&gl=TR&hl=en"
+    },
+    {
+      "package": "com.youku.international.phone",
+      "label": "YOUKU-Drama,Shorts,Show,Anime",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.youku.international.phone&gl=TR&hl=en"
+    },
+    {
+      "package": "limex.tv.izle.canli.android",
+      "label": "TV IZLE",
+      "category": "streaming",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=limex.tv.izle.canli.android&gl=TR&hl=en"
+    },
+    {
+      "package": "com.blockabc.cctip",
+      "label": "Cwallet - Secure Crypto Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.blockabc.cctip&gl=TR&hl=en"
+    },
+    {
+      "package": "com.erkoft74.cuzdan",
+      "label": "Cüzdan: Expense Tracker",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.erkoft74.cuzdan&gl=TR&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=TR&hl=en"
+    },
+    {
+      "package": "com.golemapps.cardwallet",
+      "label": "Card Wallet – Mobile Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.golemapps.cardwallet&gl=TR&hl=en"
+    },
+    {
+      "package": "com.mangopayment.mangoapp",
+      "label": "Billetera Mango",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mangopayment.mangoapp&gl=TR&hl=en"
+    },
+    {
+      "package": "com.marcotardanico.wallyfor",
+      "label": "Wallyfor",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.marcotardanico.wallyfor&gl=TR&hl=en"
+    },
+    {
+      "package": "com.mobikwik_new",
+      "label": "MobiKwik: Loans, UPI & Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mobikwik_new&gl=TR&hl=en"
+    },
+    {
+      "package": "com.naviapp",
+      "label": "Navi: UPI, Payments, Insurance",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.naviapp&gl=TR&hl=en"
+    },
+    {
+      "package": "com.oppi.wallet",
+      "label": "Oppi: Crypto Wallet & Card",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.oppi.wallet&gl=TR&hl=en"
+    },
+    {
+      "package": "com.techlogix.mobilinkcustomer",
+      "label": "JazzCash - Your Mobile Account",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.techlogix.mobilinkcustomer&gl=TR&hl=en"
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "label": "Trust: Crypto & Bitcoin Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp&gl=TR&hl=en"
+    },
+    {
+      "package": "id.dana",
+      "label": "DANA Indonesia Digital Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=id.dana&gl=TR&hl=en"
+    },
+    {
+      "package": "io.safepal.wallet",
+      "label": "SafePal: Crypto Wallet BTC NFT",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=io.safepal.wallet&gl=TR&hl=en"
+    },
+    {
+      "package": "mm.com.wavemoney.wavepay",
+      "label": "WavePay APP by Wave Money",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=mm.com.wavemoney.wavepay&gl=TR&hl=en"
+    },
+    {
+      "package": "net.one97.paytm",
+      "label": "Paytm: Secure UPI Payments",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=net.one97.paytm&gl=TR&hl=en"
+    }
+  ]
+}

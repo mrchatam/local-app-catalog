@@ -1,0 +1,340 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "PK",
+  "categories": [
+    "banking",
+    "messaging",
+    "rideshare",
+    "shopping",
+    "streaming",
+    "telecom",
+    "wallet"
+  ],
+  "counts": {
+    "entries": 25,
+    "active_entries": 25,
+    "legacy_entries": 0,
+    "categories": 7,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "com.binance.dev",
+      "com.personale.credit.carry.cash.loan.paisaya",
+      "com.tech.bazaar.easykhata",
+      "com.techlogix.mobilinkcustomer",
+      "com.transferwise.android",
+      "pk.com.telenor.phoenix"
+    ],
+    "messaging": [
+      "com.migo.mobile",
+      "com.talkin.learn",
+      "com.thankyo.hwgame",
+      "com.udna.tellotalk",
+      "com.unearby.sayhi",
+      "com.voicechat.live.group",
+      "omegle.tv"
+    ],
+    "rideshare": [
+      "com.grabtaxi.passenger",
+      "com.miniclip.carrom"
+    ],
+    "shopping": [
+      "com.daraz.shop.lite.sa"
+    ],
+    "streaming": [
+      "com.aimusic.videoeditor",
+      "com.dazzleo.qissa",
+      "com.newreading.goodreels",
+      "com.storymatrix.drama",
+      "com.storyreel.tv.android"
+    ],
+    "telecom": [
+      "com.telenor.pakistan.mytelenor"
+    ],
+    "wallet": [
+      "com.gojek.gopay",
+      "com.king.candycrushsaga",
+      "com.wallet.crypto.trustapp"
+    ]
+  },
+  "entries": [
+    {
+      "package": "com.binance.dev",
+      "label": "Binance: Buy Bitcoin & Crypto",
+      "category": "banking",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.binance.dev&gl=PK&hl=en"
+    },
+    {
+      "package": "com.personale.credit.carry.cash.loan.paisaya",
+      "label": "Paisayaar-Easy Safe Cash Loan",
+      "category": "banking",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.personale.credit.carry.cash.loan.paisaya&gl=PK&hl=en"
+    },
+    {
+      "package": "com.tech.bazaar.easykhata",
+      "label": "Easy Khata, Apka Digital Khata",
+      "category": "banking",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tech.bazaar.easykhata&gl=PK&hl=en"
+    },
+    {
+      "package": "com.techlogix.mobilinkcustomer",
+      "label": "JazzCash",
+      "category": "banking",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.techlogix.mobilinkcustomer&gl=PK&hl=en"
+    },
+    {
+      "package": "com.transferwise.android",
+      "label": "Wise: International Transfers",
+      "category": "banking",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.transferwise.android&gl=PK&hl=en"
+    },
+    {
+      "package": "pk.com.telenor.phoenix",
+      "label": "easypaisa",
+      "category": "banking",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=pk.com.telenor.phoenix&gl=PK&hl=en"
+    },
+    {
+      "package": "com.migo.mobile",
+      "label": "MIGO Live-Voice and Video Chat",
+      "category": "messaging",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.migo.mobile&gl=PK&hl=en"
+    },
+    {
+      "package": "com.talkin.learn",
+      "label": "Talkin: Global Friends & Chat",
+      "category": "messaging",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-15",
+      "evidence": "https://play.google.com/store/apps/details?id=com.talkin.learn&gl=PK&hl=en"
+    },
+    {
+      "package": "com.thankyo.hwgame",
+      "label": "StreamKar - Live Stream & Chat",
+      "category": "messaging",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.thankyo.hwgame&gl=PK&hl=en"
+    },
+    {
+      "package": "com.udna.tellotalk",
+      "label": "Tellotalk",
+      "category": "messaging",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.udna.tellotalk&gl=PK&hl=en"
+    },
+    {
+      "package": "com.unearby.sayhi",
+      "label": "SayHi Chat Meet Dating People",
+      "category": "messaging",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.unearby.sayhi&gl=PK&hl=en"
+    },
+    {
+      "package": "com.voicechat.live.group",
+      "label": "YoHo: Group voice chat",
+      "category": "messaging",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-14",
+      "evidence": "https://play.google.com/store/apps/details?id=com.voicechat.live.group&gl=PK&hl=en"
+    },
+    {
+      "package": "omegle.tv",
+      "label": "OmeTV – Video Chat Alternative",
+      "category": "messaging",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-15",
+      "evidence": "https://play.google.com/store/apps/details?id=omegle.tv&gl=PK&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=PK&hl=en"
+    },
+    {
+      "package": "com.miniclip.carrom",
+      "label": "Carrom Pool: Board Game",
+      "category": "rideshare",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.miniclip.carrom&gl=PK&hl=en"
+    },
+    {
+      "package": "com.daraz.shop.lite.sa",
+      "label": "Daraz Lite App",
+      "category": "shopping",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.daraz.shop.lite.sa&gl=PK&hl=en"
+    },
+    {
+      "package": "com.aimusic.videoeditor",
+      "label": "Drama TV – Short Drama Series",
+      "category": "streaming",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.aimusic.videoeditor&gl=PK&hl=en"
+    },
+    {
+      "package": "com.dazzleo.qissa",
+      "label": "Qissa: Pakistani Drama Serials",
+      "category": "streaming",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-05",
+      "evidence": "https://play.google.com/store/apps/details?id=com.dazzleo.qissa&gl=PK&hl=en"
+    },
+    {
+      "package": "com.newreading.goodreels",
+      "label": "GoodShort - Short Dramas Hub",
+      "category": "streaming",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-20",
+      "evidence": "https://play.google.com/store/apps/details?id=com.newreading.goodreels&gl=PK&hl=en"
+    },
+    {
+      "package": "com.storymatrix.drama",
+      "label": "DramaBox - Stream Drama Shorts",
+      "category": "streaming",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&gl=PK&hl=en"
+    },
+    {
+      "package": "com.storyreel.tv.android",
+      "label": "StoryReel: Drama Shorts & TV",
+      "category": "streaming",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.storyreel.tv.android&gl=PK&hl=en"
+    },
+    {
+      "package": "com.telenor.pakistan.mytelenor",
+      "label": "My Telenor",
+      "category": "telecom",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.telenor.pakistan.mytelenor&gl=PK&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=PK&hl=en"
+    },
+    {
+      "package": "com.king.candycrushsaga",
+      "label": "Candy Crush Saga",
+      "category": "wallet",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&gl=PK&hl=en"
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "label": "Trust: Crypto & Bitcoin Wallet",
+      "category": "wallet",
+      "country": "PK",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp&gl=PK&hl=en"
+    }
+  ]
+}

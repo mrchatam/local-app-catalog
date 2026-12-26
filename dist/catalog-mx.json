@@ -1,0 +1,788 @@
+{
+  "format": 1,
+  "release": "v2026.12.26",
+  "data_version": 1,
+  "generated_from": "data/",
+  "globals": [
+    "com.airbnb.android",
+    "com.alibaba.aliexpresshd",
+    "com.amazon.mShop.android.shopping",
+    "com.android.vending",
+    "com.discord",
+    "com.facebook.katana",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.walletnfcrel",
+    "com.google.android.youtube",
+    "com.instagram.android",
+    "com.linkedin.android",
+    "com.netflix.mediaclient",
+    "com.paypal.android.p2pmobile",
+    "com.spotify.music",
+    "com.ubercab",
+    "com.whatsapp",
+    "com.zhiliaoapp.musically",
+    "mini.video.chat",
+    "org.mozilla.firefox",
+    "org.telegram.messenger",
+    "org.thoughtcrime.securesms"
+  ],
+  "globals_note": "A client must not bypass the tunnel for these packages, in any country. Shipped inside every bundle so a single file is enough to build a bypass set.",
+  "country": "MX",
+  "categories": [
+    "banking",
+    "government",
+    "messaging",
+    "rideshare",
+    "shopping",
+    "streaming"
+  ],
+  "counts": {
+    "entries": 66,
+    "active_entries": 66,
+    "legacy_entries": 0,
+    "categories": 6,
+    "globals": 21
+  },
+  "packages": {
+    "banking": [
+      "cn.xender",
+      "com.acemoneytransfer.android",
+      "com.bbva.bbvacontigo",
+      "com.global66.cards",
+      "com.moneybookers.skrillpayments.neteller",
+      "com.mychime.waveremit.app",
+      "com.pagopopmobile",
+      "com.remitbee.app.app",
+      "com.remitchoiceltd",
+      "com.sec.android.easyMover",
+      "com.tenorshare.transfer",
+      "com.topremit.topremit",
+      "com.transferwise.android",
+      "com.wondershare.mobiletrans",
+      "com.wotransfer.pandaremit",
+      "com.xe.currency",
+      "creditoexpress.mxprestamo",
+      "in.wsfx.smartfx",
+      "mx.com.bancoazteca.bazdigitalmovil"
+    ],
+    "government": [
+      "com.bestonlinenews.newsmexico",
+      "com.nomade.mexicometro",
+      "com.windyty.android",
+      "loans.cash.convenience.viva.vida",
+      "mx.com.cosmocolor.movapp",
+      "st.android.imsspublico"
+    ],
+    "messaging": [
+      "app.yend.smsyend",
+      "com.gogii.textplus",
+      "com.messenger.sms.messages",
+      "me.bridgefy.main",
+      "network.loki.messenger",
+      "org.thunderdog.challegram",
+      "xyz.klinker.messenger"
+    ],
+    "rideshare": [
+      "com.arosistemas.taxienlinea",
+      "com.cotech.taxislibres",
+      "com.google.android.projection.gearhead",
+      "com.google.android.videos",
+      "com.grabtaxi.passenger",
+      "com.minicabit.android",
+      "com.myGuidoo.tsp.elTaxi",
+      "com.taxime.client",
+      "mx.eiby.eibytaxista"
+    ],
+    "shopping": [
+      "com.alibaba.intl.android.apps.poseidon",
+      "com.banggood.client",
+      "com.calii",
+      "com.ebay.mobile",
+      "com.inditex.zara",
+      "com.mercadolibre",
+      "com.privalia.mex",
+      "com.soriana.appsoriana",
+      "com.vopero.vopero",
+      "com.zzkko",
+      "mx.com.liverpool.shoppingapp",
+      "mx.elektra.appelektra",
+      "mx.justo.android"
+    ],
+    "streaming": [
+      "com.a3.sgt",
+      "com.apple.atve.androidtv.appletv",
+      "com.crunchyroll.crunchyroid",
+      "com.enzo.paulo",
+      "com.google.android.apps.youtube.kids",
+      "com.imdb.mobile",
+      "com.netflix.ninja",
+      "com.netshort.abroad",
+      "com.tubitv",
+      "com.vidangel.thechosen",
+      "net.comeandsee.thechosen",
+      "tv.pluto.android"
+    ]
+  },
+  "entries": [
+    {
+      "package": "cn.xender",
+      "label": "Xender - Quick Share, Transfer",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=cn.xender&gl=MX&hl=en"
+    },
+    {
+      "package": "com.acemoneytransfer.android",
+      "label": "ACE Money Transfer Send Money",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.acemoneytransfer.android&gl=MX&hl=en"
+    },
+    {
+      "package": "com.bbva.bbvacontigo",
+      "label": "BBVA Spain | Online Banking",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bbva.bbvacontigo&gl=MX&hl=en"
+    },
+    {
+      "package": "com.global66.cards",
+      "label": "Global66: Tu Cuenta Global",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.global66.cards&gl=MX&hl=en"
+    },
+    {
+      "package": "com.moneybookers.skrillpayments.neteller",
+      "label": "Neteller – Fast Payments",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-14",
+      "evidence": "https://play.google.com/store/apps/details?id=com.moneybookers.skrillpayments.neteller&gl=MX&hl=en"
+    },
+    {
+      "package": "com.mychime.waveremit.app",
+      "label": "Sendwave Wallet",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mychime.waveremit.app&gl=MX&hl=en"
+    },
+    {
+      "package": "com.pagopopmobile",
+      "label": "Spin by OXXO",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.pagopopmobile&gl=MX&hl=en"
+    },
+    {
+      "package": "com.remitbee.app.app",
+      "label": "RemitBee: Money Transfer & FX",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.remitbee.app.app&gl=MX&hl=en"
+    },
+    {
+      "package": "com.remitchoiceltd",
+      "label": "Remit Choice: Money Transfer",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.remitchoiceltd&gl=MX&hl=en"
+    },
+    {
+      "package": "com.sec.android.easyMover",
+      "label": "Samsung Smart Switch Mobile",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.sec.android.easyMover&gl=MX&hl=en"
+    },
+    {
+      "package": "com.tenorshare.transfer",
+      "label": "iCareFone Transfer to iPhone",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tenorshare.transfer&gl=MX&hl=en"
+    },
+    {
+      "package": "com.topremit.topremit",
+      "label": "Topremit: Money Transfer",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.topremit.topremit&gl=MX&hl=en"
+    },
+    {
+      "package": "com.transferwise.android",
+      "label": "Wise: International Transfers",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.transferwise.android&gl=MX&hl=en"
+    },
+    {
+      "package": "com.wondershare.mobiletrans",
+      "label": "Data Transfer - MobileTrans",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wondershare.mobiletrans&gl=MX&hl=en"
+    },
+    {
+      "package": "com.wotransfer.pandaremit",
+      "label": "Panda Remit: Send from US",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wotransfer.pandaremit&gl=MX&hl=en"
+    },
+    {
+      "package": "com.xe.currency",
+      "label": "Xe Money Transfer & Currency",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.xe.currency&gl=MX&hl=en"
+    },
+    {
+      "package": "creditoexpress.mxprestamo",
+      "label": "Crédito Express-Dinero rápido",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-04",
+      "evidence": "https://play.google.com/store/apps/details?id=creditoexpress.mxprestamo&gl=MX&hl=en"
+    },
+    {
+      "package": "in.wsfx.smartfx",
+      "label": "GlobalPay: Forex & Remittance",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=in.wsfx.smartfx&gl=MX&hl=en"
+    },
+    {
+      "package": "mx.com.bancoazteca.bazdigitalmovil",
+      "label": "Banco Azteca",
+      "category": "banking",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=mx.com.bancoazteca.bazdigitalmovil&gl=MX&hl=en"
+    },
+    {
+      "package": "com.bestonlinenews.newsmexico",
+      "label": "México Noticias: Última Hora",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bestonlinenews.newsmexico&gl=MX&hl=en"
+    },
+    {
+      "package": "com.nomade.mexicometro",
+      "label": "Mexico Metro: Map & Routes",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.nomade.mexicometro&gl=MX&hl=en"
+    },
+    {
+      "package": "com.windyty.android",
+      "label": "Windy.com: Weather & Radar",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.windyty.android&gl=MX&hl=en"
+    },
+    {
+      "package": "loans.cash.convenience.viva.vida",
+      "label": "Préstamo en efectivo-VIVA VIDA",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-21",
+      "evidence": "https://play.google.com/store/apps/details?id=loans.cash.convenience.viva.vida&gl=MX&hl=en"
+    },
+    {
+      "package": "mx.com.cosmocolor.movapp",
+      "label": "Licencia Digital EDOMEX",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=mx.com.cosmocolor.movapp&gl=MX&hl=en"
+    },
+    {
+      "package": "st.android.imsspublico",
+      "label": "IMSS Digital",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=st.android.imsspublico&gl=MX&hl=en"
+    },
+    {
+      "package": "app.yend.smsyend",
+      "label": "SmsYend: Virtual Number",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://play.google.com/store/apps/details?id=app.yend.smsyend&gl=MX&hl=en"
+    },
+    {
+      "package": "com.gogii.textplus",
+      "label": "textPlus: Text Message + Call",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gogii.textplus&gl=MX&hl=en"
+    },
+    {
+      "package": "com.messenger.sms.messages",
+      "label": "Messages - SMS Texting App",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.messenger.sms.messages&gl=MX&hl=en"
+    },
+    {
+      "package": "me.bridgefy.main",
+      "label": "Bridgefy - Offline Messages",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-14",
+      "evidence": "https://play.google.com/store/apps/details?id=me.bridgefy.main&gl=MX&hl=en"
+    },
+    {
+      "package": "network.loki.messenger",
+      "label": "Session - Private Messenger",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=network.loki.messenger&gl=MX&hl=en"
+    },
+    {
+      "package": "org.thunderdog.challegram",
+      "label": "Telegram X",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=org.thunderdog.challegram&gl=MX&hl=en"
+    },
+    {
+      "package": "xyz.klinker.messenger",
+      "label": "Pulse SMS (Phone/Tablet/Web)",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=xyz.klinker.messenger&gl=MX&hl=en"
+    },
+    {
+      "package": "com.arosistemas.taxienlinea",
+      "label": "Taxi en Linea MX",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.arosistemas.taxienlinea&gl=MX&hl=en"
+    },
+    {
+      "package": "com.cotech.taxislibres",
+      "label": "Taxis Libres App - Viajeros",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.cotech.taxislibres&gl=MX&hl=en"
+    },
+    {
+      "package": "com.google.android.projection.gearhead",
+      "label": "Android Auto",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead&gl=MX&hl=en"
+    },
+    {
+      "package": "com.google.android.videos",
+      "label": "Google TV",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.videos&gl=MX&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=MX&hl=en"
+    },
+    {
+      "package": "com.minicabit.android",
+      "label": "minicabit: UK Taxi & Transfers",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.minicabit.android&gl=MX&hl=en"
+    },
+    {
+      "package": "com.myGuidoo.tsp.elTaxi",
+      "label": "elTaxi",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.myGuidoo.tsp.elTaxi&gl=MX&hl=en"
+    },
+    {
+      "package": "com.taxime.client",
+      "label": "TaxiMe",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.taxime.client&gl=MX&hl=en"
+    },
+    {
+      "package": "mx.eiby.eibytaxista",
+      "label": "Eiby Taxista",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=mx.eiby.eibytaxista&gl=MX&hl=en"
+    },
+    {
+      "package": "com.alibaba.intl.android.apps.poseidon",
+      "label": "Alibaba.com - B2B marketplace",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&gl=MX&hl=en"
+    },
+    {
+      "package": "com.banggood.client",
+      "label": "Banggood - Online Shopping",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.banggood.client&gl=MX&hl=en"
+    },
+    {
+      "package": "com.calii",
+      "label": "Calii: Súper a domicilio",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=com.calii&gl=MX&hl=en"
+    },
+    {
+      "package": "com.ebay.mobile",
+      "label": "eBay online shopping & selling",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ebay.mobile&gl=MX&hl=en"
+    },
+    {
+      "package": "com.inditex.zara",
+      "label": "Zara",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inditex.zara&gl=MX&hl=en"
+    },
+    {
+      "package": "com.mercadolibre",
+      "label": "Mercado Libre: Compras 10.10",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mercadolibre&gl=MX&hl=en"
+    },
+    {
+      "package": "com.privalia.mex",
+      "label": "Privalia MX - Outlet de moda",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.privalia.mex&gl=MX&hl=en"
+    },
+    {
+      "package": "com.soriana.appsoriana",
+      "label": "Soriana",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.soriana.appsoriana&gl=MX&hl=en"
+    },
+    {
+      "package": "com.vopero.vopero",
+      "label": "Vopero - Tienda de Ropa",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.vopero.vopero&gl=MX&hl=en"
+    },
+    {
+      "package": "com.zzkko",
+      "label": "SHEIN-Shopping Online",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=MX&hl=en"
+    },
+    {
+      "package": "mx.com.liverpool.shoppingapp",
+      "label": "Liverpool",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-09-30",
+      "evidence": "https://play.google.com/store/apps/details?id=mx.com.liverpool.shoppingapp&gl=MX&hl=en"
+    },
+    {
+      "package": "mx.elektra.appelektra",
+      "label": "Elektra: compras en línea",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=mx.elektra.appelektra&gl=MX&hl=en"
+    },
+    {
+      "package": "mx.justo.android",
+      "label": "Jüsto - El súper 100% digital",
+      "category": "shopping",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-09",
+      "evidence": "https://play.google.com/store/apps/details?id=mx.justo.android&gl=MX&hl=en"
+    },
+    {
+      "package": "com.a3.sgt",
+      "label": "atresplayer・Estrenos de Series",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.a3.sgt&gl=MX&hl=en"
+    },
+    {
+      "package": "com.apple.atve.androidtv.appletv",
+      "label": "Apple TV: Shows, Movies & More",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.apple.atve.androidtv.appletv&gl=MX&hl=en"
+    },
+    {
+      "package": "com.crunchyroll.crunchyroid",
+      "label": "Crunchyroll: Anime Streaming",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid&gl=MX&hl=en"
+    },
+    {
+      "package": "com.enzo.paulo",
+      "label": "Seekee - AI Search & Assistant",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.enzo.paulo&gl=MX&hl=en"
+    },
+    {
+      "package": "com.google.android.apps.youtube.kids",
+      "label": "YouTube Kids",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.kids&gl=MX&hl=en"
+    },
+    {
+      "package": "com.imdb.mobile",
+      "label": "IMDb: Movies & TV Shows",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.imdb.mobile&gl=MX&hl=en"
+    },
+    {
+      "package": "com.netflix.ninja",
+      "label": "Netflix",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netflix.ninja&gl=MX&hl=en"
+    },
+    {
+      "package": "com.netshort.abroad",
+      "label": "NetShort - Popular Dramas & TV",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.netshort.abroad&gl=MX&hl=en"
+    },
+    {
+      "package": "com.tubitv",
+      "label": "Tubi: Free Movies & Live TV",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tubitv&gl=MX&hl=en"
+    },
+    {
+      "package": "com.vidangel.thechosen",
+      "label": "Angel: Watch Movies & TV Shows",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.vidangel.thechosen&gl=MX&hl=en"
+    },
+    {
+      "package": "net.comeandsee.thechosen",
+      "label": "The Chosen",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=net.comeandsee.thechosen&gl=MX&hl=en"
+    },
+    {
+      "package": "tv.pluto.android",
+      "label": "Pluto TV: Watch Free Movies/TV",
+      "category": "streaming",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-08",
+      "evidence": "https://play.google.com/store/apps/details?id=tv.pluto.android&gl=MX&hl=en"
+    }
+  ]
+}
