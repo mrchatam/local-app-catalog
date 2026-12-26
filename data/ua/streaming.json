@@ -3,6 +3,16 @@
   "category": "streaming",
   "apps": [
     {
+      "package": "app.ukrflix.com",
+      "label": "Ukrflix — Кіно українською",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-26",
+      "evidence": "https://play.google.com/store/apps/details?id=app.ukrflix.com&gl=UA&hl=en"
+    },
+    {
       "package": "com.apple.atve.androidtv.appletv",
       "label": "Apple TV: Shows, Movies & More",
       "category": "streaming",
