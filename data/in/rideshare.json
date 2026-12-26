@@ -13,6 +13,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.disha.quickride&gl=IN&hl=en"
     },
     {
+      "package": "com.droptaxi.clientappnew",
+      "label": "droptaxi",
+      "category": "rideshare",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.droptaxi.clientappnew&gl=IN&hl=en"
+    },
+    {
       "package": "com.eaglefleet.redtaxi",
       "label": "RedTaxi: Book Cab, Auto & Bike",
       "category": "rideshare",
@@ -23,6 +33,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.eaglefleet.redtaxi&gl=IN&hl=en"
     },
     {
+      "package": "com.getcabin.smart",
+      "label": "getcab.in",
+      "category": "rideshare",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.getcabin.smart&gl=IN&hl=en"
+    },
+    {
       "package": "com.gozocabs.client",
       "label": "Gozo Cabs - Travel all India",
       "category": "rideshare",
@@ -31,6 +51,36 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.gozocabs.client&gl=IN&hl=en"
+    },
+    {
+      "package": "com.grabtaxi.passenger",
+      "label": "Grab - Taxi & Food Delivery",
+      "category": "rideshare",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=IN&hl=en"
+    },
+    {
+      "package": "com.happytravels.amycab.customer",
+      "label": "One Way Cab, Taxi, Auto, Bike",
+      "category": "rideshare",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.happytravels.amycab.customer&gl=IN&hl=en"
+    },
+    {
+      "package": "com.humblemobile.consumer",
+      "label": "DriveU: Hire Driver for Car",
+      "category": "rideshare",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-22",
+      "evidence": "https://play.google.com/store/apps/details?id=com.humblemobile.consumer&gl=IN&hl=en"
     },
     {
       "package": "com.olacabs.customer",
@@ -71,6 +121,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.trevcabs.app&gl=IN&hl=en"
+    },
+    {
+      "package": "com.zencabs.passanger",
+      "label": "ZenCabs",
+      "category": "rideshare",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.zencabs.passanger&gl=IN&hl=en"
+    },
+    {
+      "package": "product.customer.aalacabs",
+      "label": "Aala - Cabs,Autos,Bikes & Food",
+      "category": "rideshare",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-21",
+      "evidence": "https://play.google.com/store/apps/details?id=product.customer.aalacabs&gl=IN&hl=en"
     }
   ]
 }
