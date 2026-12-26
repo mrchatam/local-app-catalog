@@ -1,0 +1,36 @@
+{
+  "country": "ID",
+  "category": "messaging",
+  "apps": [
+    {
+      "package": "com.gagasoft.ranchat",
+      "label": "Random Chat - Stranger Chat",
+      "category": "messaging",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gagasoft.ranchat&gl=ID&hl=en"
+    },
+    {
+      "package": "com.talkin.learn",
+      "label": "Talkin: Global Friends & Chat",
+      "category": "messaging",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.talkin.learn&gl=ID&hl=en"
+    },
+    {
+      "package": "omegle.tv",
+      "label": "OmeTV – Video Chat Alternative",
+      "category": "messaging",
+      "country": "ID",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-03",
+      "evidence": "https://play.google.com/store/apps/details?id=omegle.tv&gl=ID&hl=en"
+    }
+  ]
+}

@@ -24,7 +24,8 @@ import { pushArgs, readReportCount } from "../tools/recheck/open-pr.mjs";
  */
 
 const OPEN_PR = path.join(REPO_ROOT, "tools/recheck/open-pr.mjs");
-const BRANCH = "nightly/recheck-2026-10-07";
+const BRANCH = "nightly/recheck";
+const PREPARE_BRANCH = path.join(REPO_ROOT, "tools/recheck/prepare-branch.mjs");
 
 function git(cwd, args) {
   const result = spawnSync("git", args, { cwd, encoding: "utf8" });
@@ -33,7 +34,7 @@ function git(cwd, args) {
 }
 
 /** A bare origin, one clone, and a `gh` stub that appends its argv to a log. */
-function rig({ ghExit = 0, ghStderr = "" } = {}) {
+function rig({ ghExit = 0, ghStderr = "", ghMergeExit = 0, ghViewState = "OPEN" } = {}) {
   const dir = mkdtempSync(path.join(tmpdir(), "lac-open-pr-"));
   const origin = path.join(dir, "origin.git");
   const bin = path.join(dir, "bin");
@@ -46,7 +47,16 @@ function rig({ ghExit = 0, ghStderr = "" } = {}) {
   // would make `--title "a b"` indistinguishable from two arguments.
   writeFileSync(
     gh,
-    `#!/bin/sh\nprintf 'CALL\\n' >> "$GH_LOG"\nfor a in "$@"; do printf '%s\\n' "$a" >> "$GH_LOG"; done\nprintf '%s' "$GH_STDERR"\nprintf '%s' "$GH_STDOUT"\nexit "$GH_EXIT"\n`,
+    `#!/bin/sh
+printf 'CALL\n' >> "$GH_LOG"
+for a in "$@"; do printf '%s\n' "$a" >> "$GH_LOG"; done
+if [ "$1 $2" = "pr view" ]; then printf '{"state":"%s"}' "$GH_VIEW_STATE"; exit 0; fi
+if [ "$1 $2" = "pr merge" ]; then printf '%s' "$GH_MERGE_STDERR"; exit "$GH_MERGE_EXIT"; fi
+if [ "$1 $2" = "workflow run" ]; then exit 0; fi
+printf '%s' "$GH_STDERR"
+printf '%s' "$GH_STDOUT"
+exit "$GH_EXIT"
+`,
   );
   chmodSync(gh, 0o755);
 
@@ -82,6 +92,9 @@ function rig({ ghExit = 0, ghStderr = "" } = {}) {
           GH_LOG: log,
           GH_EXIT: String(ghExit),
           GH_STDERR: ghStderr,
+          GH_MERGE_EXIT: String(ghMergeExit),
+          GH_MERGE_STDERR: ghMergeExit ? "merge conflict\n" : "",
+          GH_VIEW_STATE: ghViewState,
           GH_STDOUT: "https://example.test/pull/1\n",
         },
       },
@@ -232,16 +245,16 @@ test("open-pr refuses to publish onto the base branch", () => {
 });
 
 test("pushArgs pins the lease to the SHA the remote reported", () => {
-  assert.deepEqual(pushArgs({ branch: "nightly/recheck-2026-10-07", remoteSha: "" }), [
+  assert.deepEqual(pushArgs({ branch: "nightly/recheck", remoteSha: "" }), [
     "push",
     "origin",
-    "refs/heads/nightly/recheck-2026-10-07",
+    "refs/heads/nightly/recheck",
   ]);
-  assert.deepEqual(pushArgs({ branch: "nightly/recheck-2026-10-07", remoteSha: "abc123" }), [
+  assert.deepEqual(pushArgs({ branch: "nightly/recheck", remoteSha: "abc123" }), [
     "push",
-    "--force-with-lease=refs/heads/nightly/recheck-2026-10-07:abc123",
+    "--force-with-lease=refs/heads/nightly/recheck:abc123",
     "origin",
-    "refs/heads/nightly/recheck-2026-10-07",
+    "refs/heads/nightly/recheck",
   ]);
 });
 
@@ -254,4 +267,114 @@ test("readReportCount refuses a report it cannot count", () => {
     () => readReportCount(path.join(REPO_ROOT, "package.json"), "insertions"),
     /no insertions array/,
   );
+});
+
+test("open-pr auto-merges the rolling PR and dispatches publish", () => {
+  const r = rig();
+  try {
+    demoteOne(r.work, "legacy");
+    const result = r.runOpenPr(r.work, ["--auto-merge", "--publish-workflow", "publish-daily.yml"]);
+    assert.equal(result.status, 0, result.stderr);
+    assert.match(result.stdout, /auto-merged PR/);
+    assert.match(result.stdout, /dispatched publish-daily\.yml/);
+    const calls = r.ghCalls().map((c) => c.slice(0, 2).join(" "));
+    assert.deepEqual(calls, ["pr create", "pr view", "pr merge", "workflow run"]);
+    const merge = r.ghCalls()[2];
+    assert.ok(merge.includes("--squash") && merge.includes("--delete-branch"));
+  } finally {
+    r.cleanup();
+  }
+});
+
+test("a failed auto-merge warns, keeps the PR open, and does not publish", () => {
+  const r = rig({ ghMergeExit: 1 });
+  try {
+    demoteOne(r.work, "legacy");
+    const result = r.runOpenPr(r.work, ["--auto-merge", "--publish-workflow", "publish-daily.yml"]);
+    assert.equal(result.status, 0, "a merge failure must not fail the nightly job");
+    assert.match(result.stdout, /auto-merge .* failed/);
+    assert.match(result.stdout, /stays open/);
+    const calls = r.ghCalls().map((c) => c.slice(0, 2).join(" "));
+    assert.deepEqual(calls, ["pr create", "pr view", "pr merge"], "no publish dispatch without a merge");
+  } finally {
+    r.cleanup();
+  }
+});
+
+test("a clean night retries merging a stranded rolling PR", () => {
+  const r = rig();
+  try {
+    // No data changes tonight, but the rolling PR from a failed merge is
+    // still open: open-pr must retry it instead of stranding it forever.
+    const result = r.runOpenPr(r.work, ["--auto-merge", "--publish-workflow", "publish-daily.yml"]);
+    assert.equal(result.status, 0, result.stderr);
+    assert.match(result.stdout, /nothing to publish/);
+    assert.match(result.stdout, /auto-merged PR/);
+    const calls = r.ghCalls().map((c) => c.slice(0, 2).join(" "));
+    assert.deepEqual(calls, ["pr view", "pr merge", "workflow run"]);
+  } finally {
+    r.cleanup();
+  }
+});
+
+test("prepare-branch preserves unmerged rolling work and merges latest main", () => {
+  const r = rig();
+  try {
+    const runPrepare = (cwd, branch = BRANCH) =>
+      spawnSync(process.execPath, [PREPARE_BRANCH, "--branch", branch, "--base", "main"], {
+        cwd,
+        encoding: "utf8",
+      });
+
+    // No rolling branch yet: a no-op that leaves the base checkout alone.
+    const first = r.clone("first");
+    const absent = runPrepare(first, "nightly/never-existed");
+    assert.equal(absent.status, 0, absent.stderr);
+    assert.match(absent.stdout, /no rolling branch/);
+    assert.equal(git(first, ["rev-parse", "--abbrev-ref", "HEAD"]), "main");
+
+    // Night one publishes a demotion to the rolling branch; its merge fails,
+    // so the branch stays. Meanwhile a human advances main.
+    demoteOne(r.work, "legacy");
+    assert.equal(r.runOpenPr(r.work).status, 0);
+    const human = r.clone("human");
+    writeFileSync(path.join(human, "catalog.json"), "{\n  \"apps\": [1]\n}\n");
+    git(human, ["add", "-A"]);
+    git(human, ["commit", "-m", "human change"]);
+    git(human, ["push", "-q", "origin", "main"]);
+
+    // Night two's fresh checkout prepares the rolling branch: both the
+    // unmerged demotion and the human change must be in the tree.
+    const fresh = r.clone("fresh");
+    const prepared = runPrepare(fresh);
+    assert.equal(prepared.status, 0, prepared.stderr);
+    assert.equal(git(fresh, ["rev-parse", "--abbrev-ref", "HEAD"]), BRANCH);
+    assert.match(readFileSync(path.join(fresh, "data/ir/banking.json"), "utf8"), /legacy/);
+    assert.match(readFileSync(path.join(fresh, "catalog.json"), "utf8"), /\[1\]/);
+  } finally {
+    r.cleanup();
+  }
+});
+
+test("a clean night pushes the prepared rolling head before retrying the merge", () => {
+  const r = rig();
+  try {
+    demoteOne(r.work, "legacy");
+    assert.equal(r.runOpenPr(r.work).status, 0);
+    // prepare-branch merged main into the rolling branch locally, then
+    // tonight's tool changed nothing: the merge commit must be pushed or
+    // the retry merges the same stale head that failed before.
+    writeFileSync(path.join(r.work, "catalog.json"), '{\n  "apps": [2]\n}\n');
+    git(r.work, ["add", "-A"]);
+    git(r.work, ["commit", "-m", "merge main into rolling branch"]);
+    const result = r.runOpenPr(r.work, ["--auto-merge"]);
+    assert.equal(result.status, 0, result.stderr);
+    assert.match(result.stdout, /pushed prepared/);
+    assert.equal(
+      git(r.dir, ["ls-remote", r.origin, `refs/heads/${BRANCH}`]).split(/\s+/)[0],
+      git(r.work, ["rev-parse", "HEAD"]),
+    );
+  } finally {
+    r.cleanup();
+  }
 });

@@ -3,6 +3,36 @@
   "category": "banking",
   "apps": [
     {
+      "package": "com.ausmallfinancebank.amb",
+      "label": "AU 0101: Mobile Banking App",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ausmallfinancebank.amb&gl=SA&hl=en"
+    },
+    {
+      "package": "com.bankofbaroda.mconnect",
+      "label": "bob World:Banking & Experience",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bankofbaroda.mconnect&gl=SA&hl=en"
+    },
+    {
+      "package": "com.bca",
+      "label": "BCA mobile",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bca&gl=SA&hl=en"
+    },
+    {
       "package": "com.blockabc.cctip",
       "label": "Cwallet - Secure Crypto Wallet",
       "category": "banking",
@@ -13,6 +43,46 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.blockabc.cctip&gl=SA&hl=en"
     },
     {
+      "package": "com.bracbank.astha",
+      "label": "BRAC Bank Astha",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bracbank.astha&gl=SA&hl=en"
+    },
+    {
+      "package": "com.csam.icici.bank.imobile",
+      "label": "iMobile: Loan, Cards & Banking",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.csam.icici.bank.imobile&gl=SA&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=SA&hl=en"
+    },
+    {
+      "package": "com.ledger.live",
+      "label": "Ledger Wallet™ Crypto Wallet",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ledger.live&gl=SA&hl=en"
+    },
+    {
       "package": "com.luckyskeletonstudios.idlebanktycoon",
       "label": "Idle Bank Tycoon: Money Empire",
       "category": "banking",
@@ -21,6 +91,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.luckyskeletonstudios.idlebanktycoon&gl=SA&hl=en"
+    },
+    {
+      "package": "com.mangopayment.mangoapp",
+      "label": "Billetera Mango",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mangopayment.mangoapp&gl=SA&hl=en"
     },
     {
       "package": "com.mobikwik_new",
@@ -41,6 +121,36 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.naviapp&gl=SA&hl=en"
+    },
+    {
+      "package": "com.ofss.fcdb.mobile.android.phone.BAE.launcher",
+      "label": "Bank al Etihad - بنك الاتحاد",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-11",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ofss.fcdb.mobile.android.phone.BAE.launcher&gl=SA&hl=en"
+    },
+    {
+      "package": "com.rblbank.mobank",
+      "label": "RBL MyBank",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.rblbank.mobank&gl=SA&hl=en"
+    },
+    {
+      "package": "com.ruya.bank",
+      "label": "ruya bank",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ruya.bank&gl=SA&hl=en"
     },
     {
       "package": "com.techlogix.mobilinkcustomer",
@@ -81,6 +191,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=in.org.npci.upiapp&gl=SA&hl=en"
+    },
+    {
+      "package": "io.metamask",
+      "label": "MetaMask: Trade Crypto",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-29",
+      "evidence": "https://play.google.com/store/apps/details?id=io.metamask&gl=SA&hl=en"
+    },
+    {
+      "package": "mm.com.wavemoney.wavepay",
+      "label": "WavePay APP by Wave Money",
+      "category": "banking",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-13",
+      "evidence": "https://play.google.com/store/apps/details?id=mm.com.wavemoney.wavepay&gl=SA&hl=en"
     },
     {
       "package": "net.one97.paytm",

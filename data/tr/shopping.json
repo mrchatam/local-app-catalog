@@ -23,6 +23,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&gl=TR&hl=en"
     },
     {
+      "package": "com.avrora.app",
+      "label": "Аврора New",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.avrora.app&gl=TR&hl=en"
+    },
+    {
       "package": "com.banggood.client",
       "label": "Banggood - Online Shopping",
       "category": "shopping",
@@ -53,6 +63,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.flipkart.android&gl=TR&hl=en"
     },
     {
+      "package": "com.getir",
+      "label": "getir: groceries, food&beyond",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.getir&gl=TR&hl=en"
+    },
+    {
       "package": "com.inditex.zara",
       "label": "Zara",
       "category": "shopping",
@@ -73,6 +93,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.inomera.sm&gl=TR&hl=en"
     },
     {
+      "package": "com.lenskart.app",
+      "label": "Lenskart : Eyeglasses & More",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-20",
+      "evidence": "https://play.google.com/store/apps/details?id=com.lenskart.app&gl=TR&hl=en"
+    },
+    {
       "package": "com.markaz.app",
       "label": "Markaz: Pakistan Shopping App",
       "category": "shopping",
@@ -83,6 +113,36 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.markaz.app&gl=TR&hl=en"
     },
     {
+      "package": "com.meesho.supply",
+      "label": "Meesho: Online Shopping App",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.meesho.supply&gl=TR&hl=en"
+    },
+    {
+      "package": "com.myntra.android",
+      "label": "Myntra - Fashion Shopping App",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.myntra.android&gl=TR&hl=en"
+    },
+    {
+      "package": "com.solidict.ebebek",
+      "label": "ebebek Anne & Bebek Alışveriş",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-30",
+      "evidence": "https://play.google.com/store/apps/details?id=com.solidict.ebebek&gl=TR&hl=en"
+    },
+    {
       "package": "com.zzkko",
       "label": "SHEIN-Shopping Online",
       "category": "shopping",
@@ -91,6 +151,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.zzkko&gl=TR&hl=en"
+    },
+    {
+      "package": "tr.com.englishhome",
+      "label": "English Home: Ev & Alışveriş",
+      "category": "shopping",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-06",
+      "evidence": "https://play.google.com/store/apps/details?id=tr.com.englishhome&gl=TR&hl=en"
     }
   ]
 }

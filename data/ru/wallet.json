@@ -1,0 +1,114 @@
+{
+  "country": "RU",
+  "category": "wallet",
+  "apps": [
+    {
+      "package": "com.binance.dev",
+      "label": "Binance: Buy Bitcoin & Crypto",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://www.rustore.ru/catalog/app/com.binance.dev",
+      "store": "rustore",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://www.rustore.ru/catalog/app/com.gojek.gopay",
+      "store": "rustore",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "package": "com.koshelek.vic",
+      "label": "Кошелёк",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://www.rustore.ru/catalog/app/com.koshelek.vic",
+      "store": "rustore",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "package": "com.ledger.live",
+      "label": "Ledger Wallet™ Crypto Wallet",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://www.rustore.ru/catalog/app/com.ledger.live",
+      "store": "rustore",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "label": "Trust: Crypto & Bitcoin Wallet",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://www.rustore.ru/catalog/app/com.wallet.crypto.trustapp",
+      "store": "rustore",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "package": "com.webmoney.my",
+      "label": "WebMoney Keeper",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://www.rustore.ru/catalog/app/com.webmoney.my",
+      "store": "rustore",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "package": "exodusmovement.exodus",
+      "label": "Exodus: Crypto & Payments",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-24",
+      "evidence": "https://www.rustore.ru/catalog/app/exodusmovement.exodus",
+      "store": "rustore",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "package": "io.metamask",
+      "label": "MetaMask: Trade Crypto",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://www.rustore.ru/catalog/app/io.metamask",
+      "store": "rustore",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "package": "io.safepal.wallet",
+      "label": "SafePal: Crypto Wallet BTC NFT",
+      "category": "wallet",
+      "country": "RU",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://www.rustore.ru/catalog/app/io.safepal.wallet",
+      "store": "rustore",
+      "verified_at": "2026-12-25"
+    }
+  ]
+}

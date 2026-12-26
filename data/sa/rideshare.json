@@ -3,6 +3,16 @@
   "category": "rideshare",
   "apps": [
     {
+      "package": "com.AppRocks.now.prayer",
+      "label": "براير ناو : مواقيت الصلاة الان",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-28",
+      "evidence": "https://play.google.com/store/apps/details?id=com.AppRocks.now.prayer&gl=SA&hl=en"
+    },
+    {
       "package": "com.KuraimiBank",
       "label": "Kuraimi Jawal Application",
       "category": "rideshare",
@@ -21,6 +31,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.RedLineGames.Game49&gl=SA&hl=en"
+    },
+    {
+      "package": "com.alemi.quranwordstreasure",
+      "label": "QuranBee - كنز القرآن الكريم",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-15",
+      "evidence": "https://play.google.com/store/apps/details?id=com.alemi.quranwordstreasure&gl=SA&hl=en"
+    },
+    {
+      "package": "com.beelabs.qrf.kg2",
+      "label": "Karim and Jana - Our World",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-06",
+      "evidence": "https://play.google.com/store/apps/details?id=com.beelabs.qrf.kg2&gl=SA&hl=en"
     },
     {
       "package": "com.greentech.quran",
@@ -61,6 +91,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.pakdata.QuranMajeed&gl=SA&hl=en"
+    },
+    {
+      "package": "com.sinyee.babybus.icecream",
+      "label": "Little Panda's Ice Cream Game",
+      "category": "rideshare",
+      "country": "SA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.icecream&gl=SA&hl=en"
     }
   ]
 }

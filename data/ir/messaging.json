@@ -3,6 +3,30 @@
   "category": "messaging",
   "apps": [
     {
+      "package": "com.messages.color.messenger.sms",
+      "label": "Color Messenger: Messages, SMS",
+      "category": "messaging",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://myket.ir/app/com.messages.color.messenger.sms",
+      "store": "myket",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "package": "com.messages.color.sms.messenger",
+      "label": "Color Messages: SMS, Messenger",
+      "category": "messaging",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://myket.ir/app/com.messages.color.sms.messenger",
+      "store": "myket",
+      "verified_at": "2026-12-25"
+    },
+    {
       "package": "com.pumble",
       "label": "Pumble",
       "category": "messaging",
@@ -13,6 +37,18 @@
       "evidence": "https://myket.ir/app/com.pumble",
       "store": "myket",
       "verified_at": "2026-10-08"
+    },
+    {
+      "package": "com.simplemobiletools.smsmessenger",
+      "label": "Simple SMS Messenger",
+      "category": "messaging",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://myket.ir/app/com.simplemobiletools.smsmessenger",
+      "store": "myket",
+      "verified_at": "2026-12-16"
     },
     {
       "package": "network.loki.messenger",

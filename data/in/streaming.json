@@ -3,6 +3,16 @@
   "category": "streaming",
   "apps": [
     {
+      "package": "ahaflix.tv",
+      "label": "aha - 100% Local Entertainment",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-11",
+      "evidence": "https://play.google.com/store/apps/details?id=ahaflix.tv&gl=IN&hl=en"
+    },
+    {
       "package": "com.arj.mastii",
       "label": "Mastii OTT: Web series & Shows",
       "category": "streaming",
@@ -11,6 +21,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.arj.mastii&gl=IN&hl=en"
+    },
+    {
+      "package": "com.batrashow.androidapp",
+      "label": "Showmart: Shows, Movies & More",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-20",
+      "evidence": "https://play.google.com/store/apps/details?id=com.batrashow.androidapp&gl=IN&hl=en"
+    },
+    {
+      "package": "com.future.moviesByFawesomeAndroidTV",
+      "label": "Fawesome: Free Movies and TV",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.future.moviesByFawesomeAndroidTV&gl=IN&hl=en"
     },
     {
       "package": "com.google.android.videos",
@@ -23,6 +53,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.google.android.videos&gl=IN&hl=en"
     },
     {
+      "package": "com.mars.newatch",
+      "label": "NEWBO OTT: Movies & Series",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mars.newatch&gl=IN&hl=en"
+    },
+    {
       "package": "com.netflix.ninja",
       "label": "Netflix",
       "category": "streaming",
@@ -31,6 +71,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.netflix.ninja&gl=IN&hl=en"
+    },
+    {
+      "package": "com.runntv",
+      "label": "RunnTV - Movies, Songs & TV",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.runntv&gl=IN&hl=en"
+    },
+    {
+      "package": "com.sonyliv",
+      "label": "Sony LIV: Sports & Entmt",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.sonyliv&gl=IN&hl=en"
     },
     {
       "package": "com.suntv.sunnxt",
@@ -51,6 +111,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-09-30",
       "evidence": "https://play.google.com/store/apps/details?id=com.tatasky.binge&gl=IN&hl=en"
+    },
+    {
+      "package": "com.vidangel.thechosen",
+      "label": "Angel: Watch Movies & TV Shows",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-13",
+      "evidence": "https://play.google.com/store/apps/details?id=com.vidangel.thechosen&gl=IN&hl=en"
+    },
+    {
+      "package": "com.viewlift.hoichoi",
+      "label": "hoichoi - Movies & Web Series",
+      "category": "streaming",
+      "country": "IN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-22",
+      "evidence": "https://play.google.com/store/apps/details?id=com.viewlift.hoichoi&gl=IN&hl=en"
     },
     {
       "package": "tv.accedo.airtel.wynk",

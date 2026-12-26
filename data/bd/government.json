@@ -3,6 +3,96 @@
   "category": "government",
   "apps": [
     {
+      "package": "com.GhostInteractive.BusSimulatorBangladesh",
+      "label": "Bus Simulator Bangladesh",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.GhostInteractive.BusSimulatorBangladesh&gl=BD&hl=en"
+    },
+    {
+      "package": "com.arena.banglalinkmela.app",
+      "label": "Mukto by Banglalink (was MyBL)",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-14",
+      "evidence": "https://play.google.com/store/apps/details?id=com.arena.banglalinkmela.app&gl=BD&hl=en"
+    },
+    {
+      "package": "com.bdtraintracker.app",
+      "label": "Train Tracker BD: Live Status",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-05",
+      "evidence": "https://play.google.com/store/apps/details?id=com.bdtraintracker.app&gl=BD&hl=en"
+    },
+    {
+      "package": "com.chakroy.app",
+      "label": "Chakroy - Job Circular BD",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.chakroy.app&gl=BD&hl=en"
+    },
+    {
+      "package": "com.customs.tariff.bangladesh",
+      "label": "Customs Tariff Bangladesh",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-07",
+      "evidence": "https://play.google.com/store/apps/details?id=com.customs.tariff.bangladesh&gl=BD&hl=en"
+    },
+    {
+      "package": "com.landcalculation",
+      "label": "উত্তরাধিকার (Uttoradhikar)",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-25",
+      "evidence": "https://play.google.com/store/apps/details?id=com.landcalculation&gl=BD&hl=en"
+    },
+    {
+      "package": "com.skillobd.app",
+      "label": "Skillo BD",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.skillobd.app&gl=BD&hl=en"
+    },
+    {
+      "package": "com.thane.amiprobashi",
+      "label": "Ami Probashi",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-16",
+      "evidence": "https://play.google.com/store/apps/details?id=com.thane.amiprobashi&gl=BD&hl=en"
+    },
+    {
+      "package": "com.trainjatra.app",
+      "label": "TrainJatra: BD Train Tracking",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-05",
+      "evidence": "https://play.google.com/store/apps/details?id=com.trainjatra.app&gl=BD&hl=en"
+    },
+    {
       "package": "net.wsapps.alllawsofbangladesh",
       "label": "All Laws Of Bangladesh",
       "category": "government",
@@ -11,6 +101,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=net.wsapps.alllawsofbangladesh&gl=BD&hl=en"
+    },
+    {
+      "package": "org.passport2earning.bangladesh.twa",
+      "label": "P2E Bangladesh",
+      "category": "government",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=org.passport2earning.bangladesh.twa&gl=BD&hl=en"
     }
   ]
 }

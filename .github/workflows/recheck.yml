@@ -5,7 +5,10 @@ name: nightly-recheck
 #
 # Design rule: a demotion requires a *definite* answer. Errors (blocked, rate
 # limited, soft-404) are inconclusive and never demote. So a throttled runner
-# produces chatter-free nights, and a real takedown produces exactly one PR.
+# produces chatter-free nights, and a real takedown produces exactly one PR:
+# the single rolling nightly/recheck PR, auto-merged after the in-job
+# tests/validation pass. The PR is the audit record; a failed merge leaves
+# it open and the next night updates it instead of opening another.
 #
 # Demotion is `verified` -> `legacy`: the row is kept, the package stays in the
 # repo and in history, but consumers stop treating it as local.
@@ -22,6 +25,9 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  # Dispatch publish-daily after the auto-merge: a merge made with
+  # GITHUB_TOKEN does not trigger push workflows.
+  actions: write
 
 concurrency:
   group: nightly-recheck
@@ -32,11 +38,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: prepare-branch merges main into the rolling
+          # branch, which needs their merge base.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
+
+      # Start from the unmerged rolling branch (if a previous auto-merge
+      # failed) with latest main merged in, so demotions already in the
+      # rolling PR are seen as applied instead of dropped. Skipped on a
+      # dry-run dispatch, which must not touch the rolling branch at all.
+      - name: Prepare the rolling nightly branch
+        if: github.event_name == 'schedule' || inputs.apply
+        run: |
+          node tools/recheck/prepare-branch.mjs \
+            --branch nightly/recheck \
+            --base "$GITHUB_REF_NAME"
 
       - uses: actions/setup-python@v5
         with:
@@ -96,17 +117,21 @@ jobs:
           npm test
           npm run validate
 
-      # Committing, pushing and opening the PR is one script rather than inline
-      # shell: it is the part that regressed (a fresh checkout has no
-      # remote-tracking ref for the nightly branch, so --force-with-lease failed
-      # with "stale info" on a same-day re-run), and tests/recheck-pr.test.mjs
-      # drives it against a real bare remote.
-      - name: Open or update the demotion PR
-        if: steps.recheck.outputs.status == '1'
+      # Committing, pushing, opening/updating the PR and auto-merging it is
+      # one script rather than inline shell: it is the part that regressed (a
+      # fresh checkout has no remote-tracking ref for the nightly branch, so
+      # --force-with-lease failed with "stale info" on a same-day re-run),
+      # and tests/recheck-pr.test.mjs drives it against a real bare remote.
+      # Runs on every applying night, not only when demotions are pending,
+      # so a rolling PR whose merge failed earlier is retried.
+      - name: Publish and auto-merge the demotion PR
+        if: github.event_name == 'schedule' || inputs.apply
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           node tools/recheck/open-pr.mjs \
-            --branch "nightly/recheck-$(date -u +%Y-%m-%d)" \
+            --branch nightly/recheck \
             --base "$GITHUB_REF_NAME" \
-            --report recheck.json
+            --report recheck.json \
+            --auto-merge \
+            --publish-workflow publish-daily.yml

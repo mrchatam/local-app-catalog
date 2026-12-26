@@ -3,6 +3,56 @@
   "category": "wallet",
   "apps": [
     {
+      "package": "com.blockabc.cctip",
+      "label": "Cwallet - Secure Crypto Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.blockabc.cctip&gl=TR&hl=en"
+    },
+    {
+      "package": "com.erkoft74.cuzdan",
+      "label": "Cüzdan: Expense Tracker",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.erkoft74.cuzdan&gl=TR&hl=en"
+    },
+    {
+      "package": "com.gojek.gopay",
+      "label": "GoPay: Transfer, Payment, QRIS",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.gojek.gopay&gl=TR&hl=en"
+    },
+    {
+      "package": "com.golemapps.cardwallet",
+      "label": "Card Wallet – Mobile Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-03",
+      "evidence": "https://play.google.com/store/apps/details?id=com.golemapps.cardwallet&gl=TR&hl=en"
+    },
+    {
+      "package": "com.mangopayment.mangoapp",
+      "label": "Billetera Mango",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-17",
+      "evidence": "https://play.google.com/store/apps/details?id=com.mangopayment.mangoapp&gl=TR&hl=en"
+    },
+    {
       "package": "com.marcotardanico.wallyfor",
       "label": "Wallyfor",
       "category": "wallet",
@@ -33,6 +83,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.naviapp&gl=TR&hl=en"
     },
     {
+      "package": "com.oppi.wallet",
+      "label": "Oppi: Crypto Wallet & Card",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.oppi.wallet&gl=TR&hl=en"
+    },
+    {
       "package": "com.techlogix.mobilinkcustomer",
       "label": "JazzCash - Your Mobile Account",
       "category": "wallet",
@@ -41,6 +101,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.techlogix.mobilinkcustomer&gl=TR&hl=en"
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "label": "Trust: Crypto & Bitcoin Wallet",
+      "category": "wallet",
+      "country": "TR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-08",
+      "evidence": "https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp&gl=TR&hl=en"
     },
     {
       "package": "id.dana",

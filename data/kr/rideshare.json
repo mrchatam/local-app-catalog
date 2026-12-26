@@ -3,6 +3,16 @@
   "category": "rideshare",
   "apps": [
     {
+      "package": "app.hippotaxi.bg",
+      "label": "Hippo Taxi",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=app.hippotaxi.bg&gl=KR&hl=en"
+    },
+    {
       "package": "com.cabonline.fixutaxi",
       "label": "FixuTaxi",
       "category": "rideshare",
@@ -11,6 +21,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.cabonline.fixutaxi&gl=KR&hl=en"
+    },
+    {
+      "package": "com.eaglefleet.redtaxi",
+      "label": "RedTaxi: Book Cab, Auto & Bike",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-19",
+      "evidence": "https://play.google.com/store/apps/details?id=com.eaglefleet.redtaxi&gl=KR&hl=en"
     },
     {
       "package": "com.grabtaxi.passenger",
@@ -23,6 +43,26 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&gl=KR&hl=en"
     },
     {
+      "package": "com.inavimobility.taxi.driver",
+      "label": "아이나비M 택시호출앱 기사용",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.inavimobility.taxi.driver&gl=KR&hl=en"
+    },
+    {
+      "package": "com.taxime.client",
+      "label": "TaxiMe",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-12",
+      "evidence": "https://play.google.com/store/apps/details?id=com.taxime.client&gl=KR&hl=en"
+    },
+    {
       "package": "com.town.towncar",
       "label": "타운카 - 이웃 간 카셰어링",
       "category": "rideshare",
@@ -31,6 +71,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.town.towncar&gl=KR&hl=en"
+    },
+    {
+      "package": "io.mobinity.locker",
+      "label": "T locker 또타라커 - 지하철 물품보관전달함",
+      "category": "rideshare",
+      "country": "KR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-14",
+      "evidence": "https://play.google.com/store/apps/details?id=io.mobinity.locker&gl=KR&hl=en"
     }
   ]
 }

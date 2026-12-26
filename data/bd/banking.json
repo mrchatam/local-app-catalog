@@ -3,6 +3,16 @@
   "category": "banking",
   "apps": [
     {
+      "package": "com.binance.dev",
+      "label": "Binance: Buy Bitcoin & Crypto",
+      "category": "banking",
+      "country": "BD",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-29",
+      "evidence": "https://play.google.com/store/apps/details?id=com.binance.dev&gl=BD&hl=en"
+    },
+    {
       "package": "com.bracbank.astha",
       "label": "BRAC Bank Astha",
       "category": "banking",
