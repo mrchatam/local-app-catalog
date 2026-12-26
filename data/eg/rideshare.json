@@ -3,6 +3,26 @@
   "category": "rideshare",
   "apps": [
     {
+      "package": "com.YovoGames.taxi2",
+      "label": "Taxi for kids",
+      "category": "rideshare",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-29",
+      "evidence": "https://play.google.com/store/apps/details?id=com.YovoGames.taxi2&gl=EG&hl=en"
+    },
+    {
+      "package": "com.clarus.egypt2",
+      "label": "Egypt: Old Kingdom",
+      "category": "rideshare",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-11-14",
+      "evidence": "https://play.google.com/store/apps/details?id=com.clarus.egypt2&gl=EG&hl=en"
+    },
+    {
       "package": "com.didiglobal.passenger",
       "label": "DiDi Rider: book your rides",
       "category": "rideshare",
@@ -11,6 +31,26 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.didiglobal.passenger&gl=EG&hl=en"
+    },
+    {
+      "package": "com.eldokan.misrpharmacies",
+      "label": "Misr Pharmacies -صيدليات مصر",
+      "category": "rideshare",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-10-23",
+      "evidence": "https://play.google.com/store/apps/details?id=com.eldokan.misrpharmacies&gl=EG&hl=en"
+    },
+    {
+      "package": "com.emeint.android.myservices",
+      "label": "Ana Vodafone",
+      "category": "rideshare",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-21",
+      "evidence": "https://play.google.com/store/apps/details?id=com.emeint.android.myservices&gl=EG&hl=en"
     },
     {
       "package": "com.gettaxi.android",
