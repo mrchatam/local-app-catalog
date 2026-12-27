@@ -103,6 +103,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.namshi.android&gl=EG&hl=en"
     },
     {
+      "package": "com.stockx.stockx",
+      "label": "StockX: Live Marketplace",
+      "category": "shopping",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.stockx.stockx&gl=EG&hl=en"
+    },
+    {
       "package": "com.ubuy",
       "label": "Ubuy: International Shopping",
       "category": "shopping",
