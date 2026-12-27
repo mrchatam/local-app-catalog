@@ -51,6 +51,16 @@
       "added_by": "@local-app-catalog",
       "added_at": "2026-10-08",
       "evidence": "https://play.google.com/store/apps/details?id=com.lalamove.global.driver.sea&gl=BR&hl=en"
+    },
+    {
+      "package": "com.lml.motoristaesperto",
+      "label": "Motorista Esperto: Copiloto",
+      "category": "rideshare",
+      "country": "BR",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.lml.motoristaesperto&gl=BR&hl=en"
     }
   ]
 }

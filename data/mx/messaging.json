@@ -33,6 +33,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.messenger.sms.messages&gl=MX&hl=en"
     },
     {
+      "package": "io.keet.app",
+      "label": "Keet - Private Encrypted Chat",
+      "category": "messaging",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-27",
+      "evidence": "https://play.google.com/store/apps/details?id=io.keet.app&gl=MX&hl=en"
+    },
+    {
       "package": "me.bridgefy.main",
       "label": "Bridgefy - Offline Messages",
       "category": "messaging",

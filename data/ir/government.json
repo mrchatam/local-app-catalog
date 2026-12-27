@@ -123,6 +123,30 @@
       "verified_at": "2026-10-08"
     },
     {
+      "package": "com.peykasa.afarinak.afarinakapp",
+      "label": "Afarinak | Unlimited Fun",
+      "category": "government",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-27",
+      "evidence": "https://myket.ir/app/com.peykasa.afarinak.afarinakapp",
+      "store": "myket",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "package": "com.tankhahgardan.domus",
+      "label": "تنخواه گردان - مدیریت هزینه ها",
+      "category": "government",
+      "country": "IR",
+      "confidence": "verified",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-27",
+      "evidence": "https://cafebazaar.ir/app/com.tankhahgardan.domus",
+      "store": "cafe_bazaar",
+      "verified_at": "2026-12-27"
+    },
+    {
       "package": "com.torporgames.suzerain",
       "label": "Suzerain",
       "category": "government",

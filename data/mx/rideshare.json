@@ -13,6 +13,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.arosistemas.taxienlinea&gl=MX&hl=en"
     },
     {
+      "package": "com.autocab.taxibooker.moviltaxi.cartagena",
+      "label": "Taxi Taxi",
+      "category": "rideshare",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-27",
+      "evidence": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.moviltaxi.cartagena&gl=MX&hl=en"
+    },
+    {
       "package": "com.cotech.taxislibres",
       "label": "Taxis Libres App - Viajeros",
       "category": "rideshare",
