@@ -113,6 +113,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.planet.imax&gl=UA&hl=en"
     },
     {
+      "package": "com.vidangel.thechosen",
+      "label": "Angel: Watch Movies & TV Shows",
+      "category": "streaming",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-29",
+      "evidence": "https://play.google.com/store/apps/details?id=com.vidangel.thechosen&gl=UA&hl=en"
+    },
+    {
       "package": "net.comeandsee.thechosen",
       "label": "The Chosen",
       "category": "streaming",

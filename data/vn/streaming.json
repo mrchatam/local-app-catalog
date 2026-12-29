@@ -113,6 +113,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.storymatrix.drama&gl=VN&hl=en"
     },
     {
+      "package": "com.viewlift.hoichoi",
+      "label": "hoichoi - Movies & Web Series",
+      "category": "streaming",
+      "country": "VN",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-29",
+      "evidence": "https://play.google.com/store/apps/details?id=com.viewlift.hoichoi&gl=VN&hl=en"
+    },
+    {
       "package": "com.youku.international.phone",
       "label": "YOUKU-Drama,Shorts,Show,Anime",
       "category": "streaming",

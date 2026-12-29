@@ -3,6 +3,16 @@
   "category": "government",
   "apps": [
     {
+      "package": "com.Maple.StatesOfMexicoQuiz",
+      "label": "States of Mexico Quiz",
+      "category": "government",
+      "country": "MX",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-29",
+      "evidence": "https://play.google.com/store/apps/details?id=com.Maple.StatesOfMexicoQuiz&gl=MX&hl=en"
+    },
+    {
       "package": "com.bestonlinenews.newsmexico",
       "label": "México Noticias: Última Hora",
       "category": "government",
