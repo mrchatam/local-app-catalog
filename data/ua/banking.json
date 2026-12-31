@@ -63,6 +63,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.luckyskeletonstudios.idlebanktycoon&gl=UA&hl=en"
     },
     {
+      "package": "com.ua.mtb.bank",
+      "label": "MTB360: Mobile Bank",
+      "category": "banking",
+      "country": "UA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2026-12-31",
+      "evidence": "https://play.google.com/store/apps/details?id=com.ua.mtb.bank&gl=UA&hl=en"
+    },
+    {
       "package": "com.vostok.bv",
       "label": "VST bank — online banking",
       "category": "banking",
