@@ -53,6 +53,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.ncwallet&gl=EG&hl=en"
     },
     {
+      "package": "com.peersyst.nearmobilewallet",
+      "label": "NEAR Mobile - Crypto Wallet",
+      "category": "wallet",
+      "country": "EG",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2027-01-01",
+      "evidence": "https://play.google.com/store/apps/details?id=com.peersyst.nearmobilewallet&gl=EG&hl=en"
+    },
+    {
       "package": "com.premier.customer",
       "label": "Premier Wallet",
       "category": "wallet",
