@@ -93,6 +93,16 @@
       "evidence": "https://play.google.com/store/apps/details?id=com.sozap.badmen&gl=ZA&hl=en"
     },
     {
+      "package": "com.transferwise.android",
+      "label": "Wise: International Transfers",
+      "category": "banking",
+      "country": "ZA",
+      "confidence": "community",
+      "added_by": "@local-app-catalog",
+      "added_at": "2027-01-01",
+      "evidence": "https://play.google.com/store/apps/details?id=com.transferwise.android&gl=ZA&hl=en"
+    },
+    {
       "package": "com.transsnet.palmpay",
       "label": "PalmPay - Smarter Way to Bank",
       "category": "banking",
