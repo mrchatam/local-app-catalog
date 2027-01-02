@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "release": "v2027.01.02",
+  "artifact_count": 19,
+  "total_bytes": 876325,
+  "checksums": "SHA256SUMS",
+  "artifacts": [
+    {
+      "name": "catalog-all.json",
+      "bytes": 443036,
+      "sha256": "57fb2f4d34b670dbf5ee0128551aa684ed241b353b26fafca23c702f31de5e74"
+    },
+    {
+      "name": "catalog-bd.json",
+      "bytes": 19858,
+      "sha256": "8f9a4672634452141c6d7703988818daeab8f50d3824cdbad7ea1194c76410c3"
+    },
+    {
+      "name": "catalog-br.json",
+      "bytes": 39954,
+      "sha256": "f7a325d91817fb05a4341850d68f420d98e7374aa8e140a60f42ca1b989759aa"
+    },
+    {
+      "name": "catalog-eg.json",
+      "bytes": 33171,
+      "sha256": "fb7600ba6747bbe0fe924e8a03d22a9d07c4a666e1f8c920c3d14a6fe6f2f89f"
+    },
+    {
+      "name": "catalog-id.json",
+      "bytes": 18924,
+      "sha256": "ce2844ac98bed7a6bb58e96c7356deacee025f294aba41af1e3b92a4c73a2b58"
+    },
+    {
+      "name": "catalog-in.json",
+      "bytes": 35547,
+      "sha256": "7c843009d5b1b86b65c95d6261f6eff9bd636188996c69b439b7d31465d34e83"
+    },
+    {
+      "name": "catalog-ir.json",
+      "bytes": 37764,
+      "sha256": "23cf693399191e043c2b0ca94bdbfbdefed04bdfa1a52b14c12afee09a0ac169"
+    },
+    {
+      "name": "catalog-jp.json",
+      "bytes": 23092,
+      "sha256": "2b9a19407d1b077e409869a4d61cdd53744ee0408f5d9f4c1ab1354189ca2d11"
+    },
+    {
+      "name": "catalog-kr.json",
+      "bytes": 14953,
+      "sha256": "566e3a55c3a1c1104d0cb552e3b1282393ede7a1e6a3f754ea604a0a59fe1321"
+    },
+    {
+      "name": "catalog-mx.json",
+      "bytes": 28564,
+      "sha256": "1572279fb28521f6966a96bd1e572698a5fcf257f6d813129b54a0bf57d2f527"
+    },
+    {
+      "name": "catalog-ng.json",
+      "bytes": 23887,
+      "sha256": "54c1dc8d9e7ec257d186cc69334eaaaf1fb6acee52039d05d0be26c5a07f776f"
+    },
+    {
+      "name": "catalog-ph.json",
+      "bytes": 18181,
+      "sha256": "957bc25ae478d753960a05cbe647885acdbdfb537a25baa3442f774b213228d9"
+    },
+    {
+      "name": "catalog-pk.json",
+      "bytes": 11134,
+      "sha256": "ee1c51a80f39add5e711f9544df0242ddf4832d226cedebd694e0d1a7bdd3520"
+    },
+    {
+      "name": "catalog-ru.json",
+      "bytes": 13247,
+      "sha256": "c641408163f5c030a81ef057a0caab1ae4f7d0cdbb1563abb1a92a9c4201bc7f"
+    },
+    {
+      "name": "catalog-sa.json",
+      "bytes": 21611,
+      "sha256": "9bc3d1104a0f561a3321cb08a919b7068c73ba383a5cb486000366fdc36ccc3e"
+    },
+    {
+      "name": "catalog-tr.json",
+      "bytes": 28447,
+      "sha256": "3fe6ba2518717f775891609ac78a44b6ddcc65452b872a72b3aa56066501a4ae"
+    },
+    {
+      "name": "catalog-ua.json",
+      "bytes": 26764,
+      "sha256": "81497d3dccb97bd92bc995c8b6f3e6d177ccd00106fd0dfbfd4fc71a8a566ee3"
+    },
+    {
+      "name": "catalog-vn.json",
+      "bytes": 22003,
+      "sha256": "0d8cdf9790faad3a60657b7abad76e15a5d2b67aeb7f01ed4ec309aa6d9a5011"
+    },
+    {
+      "name": "catalog-za.json",
+      "bytes": 16188,
+      "sha256": "40963ef1764ddca0864226be5ff2798e93d578f1db61c9fac9bd2f6e38fd330d"
+    }
+  ],
+  "generated_at": "2027-01-02T09:37:34Z"
+}
